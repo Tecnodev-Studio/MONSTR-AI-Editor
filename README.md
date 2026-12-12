@@ -11,9 +11,10 @@ MONSTR AI Editor is an expert system, not just a renderer: it turns any AI agent
 No subscriptions, no API keys, no cloud render, no paid assets. Everything is Python + FFmpeg.
 
 ## What you get
-- **Worked examples for all 40 styles** (`mgs/examples.py`, `docs/examples.md`) - a drawable example scene per motion style M1-M20, and a concrete edit decision list + timeline strip per editing style E1-E20 (shot lengths, transitions, SFX landings), with galleries in `examples/motion_gallery/` and `examples/editing_gallery/`.
-- **Ready-made code presets for all 40 styles** (`mgs/presets.py`, `docs/presets.md`) - palette/easing/timing/transition/caption/SFX tokens per number, drawing helpers for M1/M2/M5/M6/M19, a demo project and automated preset tests in CI.
-- **Reference-style cloning + numbered style picker** - send a reference video and the agent measures its design system (palette, type, layout, motion, cuts, sound), writes a style fingerprint and applies it to your script/audio/shots; or pick a style by number (**M1-M20** motion design, **E1-E20** editing) when you cannot describe what you want: `docs/design-and-reference-styles.md`.
+- **41 editing styles** - 20 core (continuity to ASMR) + 21 edit-culture styles E21-E41 studied frame by frame from real YouTube EDIT videos (Me & Bro duo, velocity, phonk, sad multifandom, typography lyrics, football, car, manga...), each with source and recipe in `docs/editing-styles.md`.
+- **Worked examples for all 61 styles** (`mgs/examples.py`, `docs/examples.md`) - a drawable example scene per motion style M1-M20, and a concrete edit decision list + timeline strip per editing style E1-E41 (shot lengths, transitions, SFX landings), with galleries in `examples/motion_gallery/` and `examples/editing_gallery/`.
+- **Ready-made code presets for all 61 styles** (`mgs/presets.py`, `docs/presets.md`) - palette/easing/timing/transition/caption/SFX tokens per number, drawing helpers for M1/M2/M5/M6/M19, a demo project and automated preset tests in CI.
+- **Reference-style cloning + numbered style picker** - send a reference video and the agent measures its design system (palette, type, layout, motion, cuts, sound), writes a style fingerprint and applies it to your script/audio/shots; or pick a style by number (**M1-M20** motion design, **E1-E41** editing) when you cannot describe what you want: `docs/design-and-reference-styles.md`.
 - **20 professional editing styles** - continuity, Soviet montage, jump-cut, cinéma vérité, news package, trailer, beat editing, vlog, retention, talking-head, podcast multicam, gaming montage, sports highlight, travel cinematic, speed ramping, match-cut, J/L-cut dialogue, split-screen, reaction, ASMR. Each teaches cutting rhythm, **when to place each transition**, **when sound effects land** relative to the picture, loudness targets and QC: `docs/editing-styles.md` (+ `docs/editing-styles.json`).
 - **20 professional styles** - kinetic typography, Swiss, Bauhaus, Memphis, neo-brutalism, flat design, isometric, 2.5D parallax, liquid motion, morphing, cel, stop motion, cut-out collage, mixed media, glitch/datamosh, synthwave, Y2K, analog film grain, data visualization, UI/product motion. Each with origin, sources, visual/motion rules, a programmatic recipe and QC checks: `docs/styles.md` (+ `docs/styles.json`).
 - **Scenes as code** - titles, cards that slide in, stamps, counters, bar/line charts, kinetic typography, lower thirds, logo reveals, whiteboard stroke drawing, confetti, speed lines, lightning, progress rings.
@@ -28,7 +29,7 @@ No subscriptions, no API keys, no cloud render, no paid assets. Everything is Py
 ## Install (3 commands)
 ```bash
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate  (recommended; some systems block global pip installs)
-pip install -r requirements.txt        # numpy, scipy, opencv-python-headless, Pillow
+pip install -r requirements.txt        # numpy, opencv-python-headless, Pillow (scipy optional)
 # install FFmpeg (free): apt install ffmpeg | brew install ffmpeg | winget install ffmpeg
 python -m mgs doctor                    # checks ffmpeg, libraries, Arabic shaping (raqm), font
 # optional: `pip install -e .` gives a short `mgs ...` command and lets you run it from any folder

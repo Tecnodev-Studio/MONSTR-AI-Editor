@@ -4,12 +4,15 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "monstr-ai-editor"
-version = "3.1.0"
-description = "MONSTR AI Editor: free, offline, model-agnostic expert system for building motion-graphics videos with code in 20 documented motion-graphics styles and 20 documented video-editing styles (Shorts/Reels/YouTube)."
+version = "4.0.0"
+description = "MONSTR AI Editor: free, offline, model-agnostic expert system for building motion-graphics videos with code in 20 documented motion-graphics styles and 41 documented video-editing styles, each with a worked example (Shorts/Reels/YouTube)."
 readme = "README.md"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.9"
-dependencies = ["numpy>=1.23", "scipy>=1.9", "opencv-python-headless>=4.7", "Pillow>=10.0"]
+dependencies = ["numpy>=1.23", "opencv-python-headless>=4.7", "Pillow>=10.0"]
+
+[project.optional-dependencies]
+audio = ["scipy>=1.9"]  # optional: numpy fallbacks exist in mgs/audio.py
 
 [project.scripts]
 mgs = "mgs.cli:main"

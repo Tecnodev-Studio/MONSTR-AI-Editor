@@ -31,11 +31,11 @@ Essentials:
 9. If the user sends a reference video, clone its style system using the
    protocol in `docs/design-and-reference-styles.md` (measure, fingerprint,
    match to numbered styles, adapt identity/assets). If the user cannot
-   describe a style, show the numbered picker (M1-M20 / E1-E20) and build
+   describe a style, show the numbered picker (M1-M20 / E1-E41) and build
    in the number they choose from their script, audio and shots.
 10. Build from `mgs/presets.py` tokens/helpers for the chosen style number
     before inventing scene code (`docs/presets.md`), and look at that
     style's worked example first (`mgs/examples.py`, `docs/examples.md`):
     the example scene for M1-M20, the example edit decision list/timeline
-    for E1-E20.
+    for E1-E41.
 11. Keep the Apache-2.0 `LICENSE` and `NOTICE` files intact.

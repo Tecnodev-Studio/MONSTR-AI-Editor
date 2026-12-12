@@ -1,14 +1,22 @@
 # Changelog
-## 3.1.0 - 2026-12-12
-Worked examples for every style: `mgs/examples.py` with a drawable example
-scene for each motion style M1-M20 (`motion_scene`) and a concrete edit
-decision list plus drawable timeline strip for each editing style E1-E20
-(`editing_example`, `editing_timeline`) - shot lengths, transitions, and
-where SFX land relative to the cut. Catalog with stills in `docs/examples.md`
-(`docs/assets/motion-examples-sheet.png`, `editing-examples-sheet.png`),
-renderable galleries in `examples/motion_gallery/` and
-`examples/editing_gallery/`, automated tests in CI (`tests/test_examples.py`).
-Agents must look at the chosen style's example before building.
+## 4.0.0 - 2026-12-12
+Examples for every style, 21 edit-culture editing styles, and a weakness-fix pass.
+- Worked examples for all 61 styles (`mgs/examples.py`, `docs/examples.md`):
+  drawable scene per motion style M1-M20, concrete edit decision list +
+  timeline strip per editing style E1-E41, galleries
+  `examples/motion_gallery/` + `examples/editing_gallery/`, tests in CI.
+- Eleven edit-culture styles E21-E31 studied frame by frame from YouTube EDIT
+  videos (user's reference Short + ten found by searching EDIT), then ten more
+  E32-E41 from a second EDIT search (football, car phonk, sad multifandom,
+  typography lyrics, velocity, sad anime, it's-just-a-movie, jumpstyle,
+  edit-audio, cars-in-space). Recipes with sources in
+  `docs/editing-styles.md` / `.json`; picker is M1-M20 + E1-E41.
+- Weakness fixes: Arabic-capable fonts are preferred over DejaVu (which has no
+  Arabic glyphs) and `doctor` verifies Arabic glyphs; scipy is now optional
+  (numpy fallbacks for filters/WAV/beat detection, lighter install); CI uses
+  current action majors (no Node 20 deprecation); `presets.helper_for(code)`
+  gives a drawing helper for every motion style; consistency tests keep
+  version/counts/docs in sync.
 
 ## 3.0.0 - 2026-12-12
 Turned the numbered picker into code: `mgs/presets.py` with machine-readable

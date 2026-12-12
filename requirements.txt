@@ -1,4 +1,5 @@
 numpy>=1.23
-scipy>=1.9
 opencv-python-headless>=4.7
 Pillow>=10.0
+# scipy is optional (numpy fallbacks in mgs/audio.py); install for best filters:
+# scipy>=1.9

@@ -22,7 +22,7 @@ Ready-made code presets for every numbered style are in `mgs/presets.py`
 (see `docs/presets.md`), and a worked example for every style is in
 `mgs/examples.py` (see `docs/examples.md`): LOOK at the chosen style's
 example before building - the drawable scene for M1-M20, the edit decision
-list and timeline strip for E1-E20 - then build from the preset
+list and timeline strip for E1-E41 - then build from the preset
 tokens/helpers first,
 customise second.
 
@@ -54,7 +54,7 @@ brand colours, recurring CTA). A channel profile outranks generic taste.
   and report what was cloned vs changed. Clone the style system, never
   protected assets/text/music/footage.
 - **Style by number:** if they cannot describe the style, show the numbered
-  picker (M1-M20 motion design, E1-E20 editing) from
+  picker (M1-M20 motion design, E1-E41 editing) from
   `docs/design-and-reference-styles.md` and ask which number. They reply
   e.g. "M5" or "M5 + E9" and send script + voice-over + shots; build in
   exactly that style. A bare number means the motion style (M).
