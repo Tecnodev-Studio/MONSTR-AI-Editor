@@ -1,0 +1,128 @@
+{
+  "name": "MONSTR AI Editor editing-style library",
+  "version": "2.1.0",
+  "license": "Apache-2.0",
+  "rule": "Pick one primary editing style per video; default to the hard cut; transitions and SFX only with a stated meaning and timing. Full recipes, transition and SFX decision tables: docs/editing-styles.md",
+  "styles": [
+    {
+      "id": "classical-continuity",
+      "name": "Classical Continuity Editing",
+      "signature": "invisible storytelling; 180-degree rule, match on action",
+      "signature_transition": "hard cut"
+    },
+    {
+      "id": "soviet-montage",
+      "name": "Soviet Montage (Eisenstein)",
+      "signature": "meaning from collision of shots; intellectual montage",
+      "signature_transition": "hard cut / collision"
+    },
+    {
+      "id": "french-new-wave-jump-cut",
+      "name": "French New Wave Jump-Cut Style",
+      "signature": "jump cuts inside continuous action; freedom over invisibility",
+      "signature_transition": "jump cut"
+    },
+    {
+      "id": "cinema-verite",
+      "name": "Documentary Observational / Cinéma Vérité",
+      "signature": "observe, don't stage; long takes, available light/sound",
+      "signature_transition": "hard cut, rare dissolve"
+    },
+    {
+      "id": "news-package",
+      "name": "News Package Editing (PKG)",
+      "signature": "track/SOT/NATs/stand-up structure, 90s-3min",
+      "signature_transition": "hard cut, J/L audio bridges"
+    },
+    {
+      "id": "trailer-editing",
+      "name": "Trailer Editing",
+      "signature": "three acts, stop-downs, braams and risers",
+      "signature_transition": "smash cut, dip to black, whoosh"
+    },
+    {
+      "id": "music-video-beat",
+      "name": "Music-Video Rhythmic / Beat Editing",
+      "signature": "cuts on downbeats and phrases; shot = bars by section",
+      "signature_transition": "beat cut, whip, match"
+    },
+    {
+      "id": "vlog-jump-cut",
+      "name": "Vlog Jump-Cut Editing",
+      "signature": "remove dead air; jump cut as rhythm and honesty",
+      "signature_transition": "jump cut, punch-in"
+    },
+    {
+      "id": "retention-editing",
+      "name": "Retention Editing (high-retention YouTube)",
+      "signature": "hook in 5-10s, re-hooks, new information pacing",
+      "signature_transition": "hard cut, pattern interrupt"
+    },
+    {
+      "id": "talking-head-educational",
+      "name": "Talking-Head Educational Editing",
+      "signature": "silence trimming, visual change about every 4s, punch-ins 110-120%",
+      "signature_transition": "jump cut + B-roll cover"
+    },
+    {
+      "id": "podcast-multicam",
+      "name": "Podcast Multicam Editing",
+      "signature": "cut on speaker/reaction, min shot about 2s, -16/-14 LUFS",
+      "signature_transition": "hard cut, J/L"
+    },
+    {
+      "id": "gaming-montage",
+      "name": "Gaming Montage (fragmovie)",
+      "signature": "kill frame is the beat frame; velocity ramps",
+      "signature_transition": "beat cut, speed ramp, shake"
+    },
+    {
+      "id": "sports-highlight",
+      "name": "Sports Highlight Editing",
+      "signature": "full speed first; replay only to clarify",
+      "signature_transition": "hard cut, replay wipe"
+    },
+    {
+      "id": "travel-cinematic",
+      "name": "Travel Cinematic Editing",
+      "signature": "1-3s shots, match/whip, max two transition families",
+      "signature_transition": "match cut, whip pan"
+    },
+    {
+      "id": "speed-ramping",
+      "name": "Speed-Ramping Action Editing",
+      "signature": "time remap: slow into the moment, fast out of it",
+      "signature_transition": "ramp as transition"
+    },
+    {
+      "id": "match-cut-led",
+      "name": "Match-Cut-Led Editing",
+      "signature": "graphic/action/sound-bridge matches carry the story",
+      "signature_transition": "match cut"
+    },
+    {
+      "id": "j-l-cut-dialogue",
+      "name": "J-Cut / L-Cut Dialogue Editing",
+      "signature": "audio leads or trails picture by frames to 2s",
+      "signature_transition": "split edit (J/L)"
+    },
+    {
+      "id": "split-screen",
+      "name": "Split-Screen / Multi-Panel Editing",
+      "signature": "simultaneous spaces/actions in one frame",
+      "signature_transition": "panel slide, hard split"
+    },
+    {
+      "id": "reaction-commentary",
+      "name": "Reaction / Commentary Editing",
+      "signature": "sync-locked source, ducked audio, credit on screen",
+      "signature_transition": "hard cut, PiP"
+    },
+    {
+      "id": "asmr-slow",
+      "name": "ASMR / Slow Sensory Editing",
+      "signature": "15-60s shots, 1-2s dissolves, no music/SFX, about -20 LUFS",
+      "signature_transition": "long dissolve"
+    }
+  ]
+}
