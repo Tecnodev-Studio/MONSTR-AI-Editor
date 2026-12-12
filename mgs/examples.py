@@ -1,5 +1,5 @@
 # Copyright 2026 Tecnodev Studio. Licensed under the Apache License 2.0 (see LICENSE).
-"""Worked examples for every numbered style (M1-M20 motion, E1-E20 editing).
+"""Worked examples for every numbered style (M1-M20 motion, E1-E41 editing).
 
 An agent building by number should LOOK at the example for the chosen code
 before building: motion examples are drawable scenes (`motion_scene`), editing
@@ -372,8 +372,206 @@ EDITING_EXAMPLES = {
           _s("Window again, darker", 25.0, "dissolve 2s", "rain fades", 0, "Bookend, then fade out")]),
 }
 
+# Edit-culture examples E21-E31 (studied from YouTube EDIT videos, 2026-12-12)
+EDITING_EXAMPLES.update({
+ 'E21': dict(scenario="Two rival characters as 'me and bro' in a 12s Short.",
+   rule='Alternate labelled singles, unite them under us:, end on dark aura clips; glitch slices on the beat.',
+   shots=[
+    _s('me: character A shrugs', 1.8, 'hard cut', 'beat hit', 0, 'Red me: label, same spot every time'),
+    _s('bro: character B points', 1.2, 'glitch slice', 'glitch zap', 0, 'Label swaps to bro:, colour stays red'),
+    _s('me: A again, new clip', 1.5, 'glitch slice', 'beat hit', 0, 'Alternate 0.6-1.8s singles'),
+    _s('bro: B smiles', 1.2, 'glitch slice', 'beat hit', 0, 'Keep faces large, centred'),
+    _s('us: both cut out on black', 2.8, 'mask zoom', 'riser', -1.0, 'Composite facing each other, label us:'),
+    _s('Aura outro: dark clips fast', 2.5, 'flash cut', 'impact hits', 0, 'Faster cuts, darker grade, end on face'),
+   ]),
+ 'E22': dict(scenario='Anime fighter edit built around one beat drop.',
+   rule='Calm portrait, eye CU, then velocity ramp into impact on the drop; neon title and credit outro.',
+   shots=[
+    _s('Neon outlined title', 2.0, 'fade in', 'synth riser', -1.5, 'Title is a graphic, not a caption'),
+    _s('Portrait slow zoom', 3.0, 'hard cut', 'music build', 0, 'Calm before the drop'),
+    _s('Eye extreme CU', 1.5, 'hard cut', 'silence beat', 0, 'Eye CU signals the drop'),
+    _s('Action velocity ramp', 2.5, 'speed ramp', 'bass hit', 0, '200% into 40% on impact frame'),
+    _s('Flash + shake hits x3', 2.0, 'flash cut', 'impacts', 0, '2-3 frame flashes, shake decays'),
+    _s('Edited-by credit card', 2.0, 'hard cut', 'music tail', 0, 'Editor brand outro'),
+   ]),
+ 'E23': dict(scenario='Flex/aura loop edit over a slowed + reverb track.',
+   rule='Loop flex clips; flash frame or collage insert on every beat; one cold grade unifies sources.',
+   shots=[
+    _s('Car front, cold grade', 2.0, 'flash cut', 'slowed kick', 0, 'Establish the flex world'),
+    _s('Character poses', 2.0, 'flash cut', 'kick + flash', 0, 'White flash frame on the beat'),
+    _s('Money close-up insert', 1.5, 'collage swap', 'kick', 0, 'Fake-collage insert as variation'),
+    _s('Duo flex shot', 2.0, 'flash cut', 'kick', 0, 'Name tag graphic appears'),
+    _s('Loop point: car again', 2.0, 'flash cut', 'kick', 0, 'Seamless loop, new insert next round'),
+   ]),
+ 'E24': dict(scenario='Movie villain/hero aura edit around one quote.',
+   rule='Quote is the spine; scenes darken and harden until the reveal lands on the key word.',
+   shots=[
+    _s('Storm wide, quote starts', 4.0, 'fade in', 'thunder low', 0, 'Voice leads, picture supports'),
+    _s('Face in shadow', 3.0, 'hard cut', 'braam soft', 0, 'Teal-dark grade throughout'),
+    _s('B&W insert: arms spread', 3.0, 'hard cut', 'quote rises', 0, 'B&W = power contrast'),
+    _s('Helmet/face reveal', 2.5, 'lightning flash', 'braam hit', 0, "Reveal on the quote's key word"),
+    _s('Emblem CU out', 3.0, 'hard cut', 'reverb tail', 0, 'End on the symbol'),
+   ]),
+ 'E25': dict(scenario='Motivational anime speech edit with glowing quote text.',
+   rule='One clip per spoken phrase; glowing keywords sync to words; hold the payoff.',
+   shots=[
+    _s('Speech starts, walk shot', 4.0, 'hard cut', 'music low', 0, 'Subtitle = glowing kinetic text'),
+    _s("'Best friends' phrase", 4.0, 'hard cut', 'swell', -0.5, 'Keyword glows on the spoken word'),
+    _s('Fight clip escalates', 5.0, 'hard cut', 'hits under voice', 0, 'Clip intensity follows speech'),
+    _s("'The act of applause' line", 4.0, 'hard cut', 'music peak', 0, 'Biggest text treatment'),
+    _s('Payoff reaction held', 3.0, 'dissolve', 'music resolves', 0, 'Hold 2-3s, let it land'),
+   ]),
+ 'E26': dict(scenario='Rival duo AMV over a Brazilian funk groove.',
+   rule='Name-title introductions, alternate on groove bars, eye zoom before the drop.',
+   shots=[
+    _s('Duo question card', 3.0, 'hard cut', 'funk intro', 0, 'Pose the duo premise'),
+    _s('Name title: character A', 3.0, 'beat cut', 'groove starts', 0, 'Signature clip + name graphic'),
+    _s('Name title: character B', 3.0, 'beat cut', 'groove', 0, 'Mirror the introduction'),
+    _s('Eye CU zoom', 2.0, 'zoom cut', 'riser', -0.8, 'Eye zoom = drop warning'),
+    _s('Intercut both, faster', 4.0, 'beat cuts', 'funk drop', 0, 'Cuts shorten to half-bars'),
+   ]),
+ 'E27': dict(scenario='Historical figure edit: paintings pulsing to funk.',
+   rule='Framed artwork over its own blurred copy; scale/shake pulse on every kick; swap art per phrase.',
+   shots=[
+    _s('Meme context clip', 3.0, 'hard cut', 'funk starts', 0, 'Hook with the joke/context'),
+    _s('Painting framed, pulsing', 4.0, 'loop cut', 'kick = zoom pulse', 0, 'White frame, blurred bg copy'),
+    _s('Second artwork swap', 4.0, 'loop cut', 'kick pulse', 0, 'Swap every 2-4 bars'),
+    _s('Film still, shake heavier', 4.0, 'loop cut', 'kick + shake', 0, 'Escalate shake on drop'),
+    _s('Meme clip returns (loop)', 3.0, 'loop cut', 'funk loop', 0, 'Loop point for replays'),
+   ]),
+ 'E28': dict(scenario="Cinematic AMV: a hero's entrance as mini-story.",
+   rule='Presents card, dialogue chapters in colour, withhold the hero until the entrance climax.',
+   shots=[
+    _s("'X presents' title card", 3.0, 'fade in', 'score starts', 0, 'Brand the edit like a film'),
+    _s('Dialogue scene, blue chapter', 6.0, 'dissolve', 'dialogue subtitled', 0, 'Subtitles carry the story'),
+    _s('Tension scene, red chapter', 6.0, 'match cut', 'score rises', 0, 'Colour = chapter change'),
+    _s('Entrance reveal', 4.0, 'hard cut', 'music peak hit', 0, 'Hero withheld until now'),
+    _s('Logo outro', 2.5, 'fade', 'score tail', 0, 'Editor logo closes'),
+   ]),
+ 'E29': dict(scenario='Long-form fight AMV with rounds structure.',
+   rule='Intros, dialogue breathers, rounds, final-round card; impacts flash on landed hits.',
+   shots=[
+    _s('Fighter intros + quotes', 10.0, 'hard cut', 'dialogue', 0, 'Name/quote cards per fighter'),
+    _s('Round 1 exchanges', 15.0, 'hard cuts', 'impact flashes', 0, 'Flash on landed hits only'),
+    _s('Dialogue breather', 8.0, 'hard cut', 'music ducks', 0, 'Story beat between rounds'),
+    _s('FINAL ROUND card', 2.0, 'smash cut', 'braam', 0, 'Card resets stakes'),
+    _s('Finishing sequence', 12.0, 'hard cuts', 'silence then impact', -0.5, 'Silence before final blow'),
+    _s('Thanks-for-watching outro', 4.0, 'fade', 'music tail', 0, 'Credit + subscribe'),
+   ]),
+ 'E30': dict(scenario='Game character loop edit over slowed funk.',
+   rule='Seamless gameplay loop; each repeat adds an effect layer synced to the beat.',
+   shots=[
+    _s('Clean gameplay loop', 6.0, 'loop cut', 'funk loop', 0, 'Loop must cut seamlessly'),
+    _s('Neon outline version', 6.0, 'flash cut', 'kick', 0, 'Effect layer 1: glow outline'),
+    _s('Emblem/heart insert', 3.0, 'hard cut', 'bass hit', 0, 'Insert breaks the loop visually'),
+    _s('Inverted colours + shake', 6.0, 'flash cut', 'kick + shake', 0, 'Escalate per repeat'),
+    _s('Clean loop returns', 6.0, 'loop cut', 'funk resolves', 0, 'Bookend for replay loop'),
+   ]),
+ 'E31': dict(scenario='Dark manga-panel edit with selective red.',
+   rule='B&W panels, blur-whip + shake between them, colour only on the accent; slam = bass hit.',
+   shots=[
+    _s('Wide manga panel push-in', 3.0, 'fade in', 'dark phonk', 0, 'B&W only, vignette'),
+    _s('Face CU, red eyes', 2.5, 'blur whip', 'bass hit', 0, 'Red accent lands with the hit'),
+    _s('Panel slam x2', 2.0, 'shake cut', 'impacts', 0, 'Shake decays after slam'),
+    _s('Silhouette wide panel', 3.0, 'blur whip', 'phonk groove', 0, 'Alternate wide / CU rhythm'),
+    _s('Final face, red flare', 2.5, 'shake cut', 'final hit', 0, 'End on the accent'),
+   ]),
+})
+
+EDITING_EXAMPLES.update({
+ 'E32': dict(scenario='World Cup moments as a cinematic anthem edit.',
+   rule='Faces, crowd, goals full-speed then slow replay; anthem carries the emotion.',
+   shots=[
+    _s('Player face CU, anthem starts', 4.0, 'fade in', 'anthem + crowd', 0, 'Emotion before action'),
+    _s('Crowd wave wide', 3.0, 'hard cut', 'crowd swell', 0, 'Scale of the moment'),
+    _s('Goal full speed', 4.0, 'hard cut', 'crowd eruption', 0, 'Truth first, no slow-mo yet'),
+    _s('Slow-mo replay, lyric peak', 5.0, 'dissolve', 'anthem peak', 0, 'Replay = feeling'),
+    _s('Celebration montage', 6.0, 'hard cuts', 'anthem chorus', 0, 'Faces and flags, warm grade'),
+   ]),
+ 'E33': dict(scenario='Car phonk edit: rolling shots and detail close-ups.',
+   rule='Low angles, cut on phonk kicks, dark grade, one accent colour.',
+   shots=[
+    _s('Front 3/4 rolling low', 3.0, 'hard cut', 'phonk kick', 0, 'Hero angle first'),
+    _s('Wheel close-up rolling', 2.0, 'beat cut', 'kick', 0, 'Detail CU on the kick'),
+    _s('Rear light CU, tunnel', 2.5, 'whip', 'kick + engine', 0, 'Whip between angles'),
+    _s('Side tracking shot', 3.0, 'beat cut', 'groove', 0, 'Keep direction consistent'),
+    _s('Night finale, lights flare', 3.5, 'hard cut', 'phonk drop', 0, 'Darkest grade, accent paint pops'),
+   ]),
+ 'E34': dict(scenario='Sad multifandom: many shows, one emotion.',
+   rule='Desaturated grade unifies sources; dialogue fragments small under the song.',
+   shots=[
+    _s('Couple scene, desaturated', 6.0, 'fade in', 'sad song', 0, 'Emotion, not plot'),
+    _s('Dialogue fragment subtitle', 5.0, 'dissolve', 'voice ducked', 0, 'Small centred subtitle'),
+    _s('Different fandom, same feeling', 6.0, 'dissolve', 'song verse', 0, 'Grade makes it one film'),
+    _s('Chorus: harder cuts', 8.0, 'hard cuts', 'song chorus', 0, 'Cuts land on lyric lines'),
+    _s('Final face, fade out', 5.0, 'dissolve', 'song tail', 0, 'End on feeling'),
+   ]),
+ 'E35': dict(scenario='Typography lyrics edit on black.',
+   rule='Words are the picture: scale, rotate, tile and slam with the singing.',
+   shots=[
+    _s('First words small, centred', 2.0, 'hard cut', 'lyric starts', 0, 'Start minimal'),
+    _s('Keyword slams huge', 1.5, 'type slam', 'vocal hit', 0, 'Scale = emphasis'),
+    _s('Repeated word tiles screen', 2.5, 'tile cut', 'repetition in lyric', 0, 'Tiling shows the loop'),
+    _s('Words rotate/stack', 3.0, 'kinetic cut', 'phrase rhythm', 0, 'Rotation follows melody'),
+    _s('Final line, accent colour', 2.5, 'hard cut', 'last note', 0, 'One accent colour only'),
+   ]),
+ 'E36': dict(scenario='Velocity edit over a dance track.',
+   rule='Slow push, whip-zoom out on the beat, cut mid-motion matching direction.',
+   shots=[
+    _s('Scene slow push 40%', 2.0, 'hard cut', 'dance beat', 0, 'Start slow'),
+    _s('Ramp to 200% zoom out', 1.0, 'velocity ramp', 'beat hit', 0, 'Ramp peaks on beat'),
+    _s('Next scene, same direction', 2.0, 'match-motion cut', 'beat', 0, 'Cut mid-motion'),
+    _s('Counter graphic flash', 1.5, 'flash cut', 'accent hit', 0, 'Numbers as accent only'),
+    _s('Final ramp + freeze', 2.0, 'ramp to freeze', 'last beat', 0, 'Freeze on the pose'),
+   ]),
+ 'E37': dict(scenario='Sad anime AMV with glowing subtitle lines.',
+   rule='Blue grade, quiet scenes, dissolves; hard cut only at the climax word.',
+   shots=[
+    _s('Girl by window, blue grade', 5.0, 'fade in', 'ballad', 0, 'Quiet opening'),
+    _s('Glowing subtitle line', 4.0, 'dissolve', 'lyric line', 0, 'Text glows, centred low'),
+    _s('Hands/object symbolic CU', 4.0, 'dissolve', 'ballad verse', 0, 'Objects carry emotion'),
+    _s('Climax word card', 2.5, 'hard cut', 'music peak', 0, 'Only hard cut in the edit'),
+    _s('Emblem fade out', 3.0, 'dissolve', 'tail', 0, 'Logo/emblem closes'),
+   ]),
+ 'E38': dict(scenario="It's just a movie: iconic sad scenes chained.",
+   rule='Restraint: longer scenes, tiny subtitles, no effects.',
+   shots=[
+    _s('Famous sad scene plays', 7.0, 'fade in', 'piano song', 0, 'Let it play, no zoom'),
+    _s('Tiny subtitle fragment', 6.0, 'dissolve', 'dialogue low', 0, 'Subtitle small, centred'),
+    _s('Next film, same emotion', 7.0, 'hard cut', 'song continues', 0, 'Escalate by scene choice'),
+    _s('Peak scene, tears', 8.0, 'dissolve', 'song peak', 0, 'Longest hold at peak'),
+    _s('Quiet final scene', 6.0, 'fade out', 'song tail', 0, 'End quietly'),
+   ]),
+ 'E39': dict(scenario='Jumpstyle phonk anime edit, very fast cutting.',
+   rule='Cut on every kick; anime/manga/B&W alternate; flash under 3/sec.',
+   shots=[
+    _s('Eye CU, purple grade', 1.5, 'hard cut', 'jumpstyle intro', 0, 'Eye before drop'),
+    _s('Anime action frame', 1.0, 'flash cut', 'kick + flash', 0, 'Flash on strongest kick'),
+    _s('Manga panel B&W', 1.0, 'shake cut', 'kick', 0, 'Alternate sources fast'),
+    _s('Shake hits x4', 2.0, 'shake cuts', 'kicks', 0, 'Shake decays fast'),
+    _s('Final pose, white flash', 1.5, 'flash cut', 'final kick', 0, 'End on pose'),
+   ]),
+ 'E40': dict(scenario='Edit-audio video: the audio is the product.',
+   rule='One seamless loop visual, fixed title card, accents pulse on beats.',
+   shots=[
+    _s('Loop visual + title card', 8.0, 'fade in', 'slowed audio starts', 0, 'Title fixed, readable'),
+    _s('Loop repeats, pulse accent', 8.0, 'loop cut', 'beat pulse', 0, 'Seamless loop point'),
+    _s('Lightning/line accent', 8.0, 'loop cut', 'accent hit', 0, 'Accent only, no new scene'),
+    _s('Loop continues to end', 8.0, 'loop cut', 'audio loop', 0, 'Credit original song'),
+   ]),
+ 'E41': dict(scenario='Surreal cars floating in space.',
+   rule='Slow drift composites, rim light, dissolves, sparse cuts.',
+   shots=[
+    _s('Car over Earth, slow drift', 6.0, 'fade in', 'slowed ambient', 0, 'Dreamlike pacing'),
+    _s('Wheel/detail in space', 5.0, 'dissolve', 'sparse hit', 0, 'Rim light sells composite'),
+    _s('Second car, asteroid field', 6.0, 'dissolve', 'ambient', 0, 'Dissolve, never hard cut'),
+    _s('Logo emblem insert', 3.0, 'dissolve', 'soft hit', 0, 'Emblem as chapter mark'),
+    _s('Final car silhouette', 6.0, 'fade out', 'tail', 0, 'End on silhouette'),
+   ]),
+})
+
 def editing_example(code):
-    """Concrete EDL for an editing style E1-E20 (scenario, rule, shots)."""
+    """Concrete EDL for an editing style E1-E41 (scenario, rule, shots)."""
     code = str(code).strip().upper()
     p = presets.get(code)
     if p["kind"] != "editing":
@@ -424,7 +622,7 @@ def editing_timeline(cv, code, t, t0):
     return cv
 
 def example_for(code):
-    """The worked example for any picker code M1-M20 / E1-E20."""
+    """The worked example for any picker code M1-M20 / E1-E41."""
     code = str(code).strip().upper(); p = presets.get(code)
     if p["kind"] == "motion":
         title, body, notice = MOTION_EXAMPLES[code]
@@ -433,4 +631,4 @@ def example_for(code):
     return dict(editing_example(code), kind="editing")
 
 def list_examples():
-    return [f"M{i}" for i in range(1, 21)] + [f"E{i}" for i in range(1, 21)]
+    return [f"M{i}" for i in range(1, 21)] + [f"E{i}" for i in range(1, 42)]

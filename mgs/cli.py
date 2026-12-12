@@ -7,8 +7,17 @@ def doctor():
     for tool in ('ffmpeg', 'ffprobe'):
         p = shutil.which(tool); print(f'{tool}:', p or 'MISSING (install ffmpeg: free, https://ffmpeg.org)'); ok &= bool(p)
     try:
-        import numpy, cv2, PIL, scipy; from . import kit
-        print('python libs: ok | raqm (Arabic shaping):', kit.has_raqm(), '| font:', kit.font_path()); ok &= kit.has_raqm()
+        import numpy, cv2, PIL; from . import kit
+        arabic = kit.font_has_arabic()
+        print('python libs: ok | raqm (Arabic shaping):', kit.has_raqm(),
+              '| font:', kit.font_path(), '| Arabic glyphs:', arabic)
+        if not arabic:
+            print('WARNING: font has no Arabic glyphs (boxes). Install Noto Sans Arabic or Cairo (free, OFL) or set MGS_FONT.')
+        try:
+            import scipy; print('scipy: present (optional)')
+        except Exception:
+            print('scipy: absent (optional, numpy fallbacks active)')
+        ok &= kit.has_raqm()
     except Exception as e: print('python libs problem:', e); ok = False
     print('cpu cores:', os.cpu_count()); return 0 if ok else 1
 

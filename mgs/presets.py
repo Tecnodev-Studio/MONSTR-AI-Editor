@@ -1,7 +1,7 @@
 # Copyright 2026 Tecnodev Studio. Licensed under the Apache License 2.0 (see LICENSE).
 """Ready-made style presets for MONSTR AI Editor.
 
-Every numbered style from the picker (M1-M20 motion design, E1-E20 editing)
+Every numbered style from the picker (M1-M20 motion design, E1-E41 editing)
 has a machine-readable preset: palette, easing, entrance/hold/exit/stagger
 timing, transition family, caption treatment and sound-landing rule. The
 most-used motion styles also have drawing helpers so an agent can build a
@@ -64,6 +64,35 @@ _EDITING = {
  "E20": ("ASMR / Slow Sensory", "long dissolve 1-2s", "15-60s shots", "no music/SFX, about -20 LUFS"),
 }
 
+# Edit-culture styles studied from YouTube EDIT videos (2026-12-12):
+# docs/editing-styles.md E21-E31, examples in mgs/examples.py.
+_EDITING.update({
+ "E21": ('Me & Bro Duo Character Edit', 'glitch slice / mask', 'alternate me:/bro: singles, then us: composite', 'phonk beat hits on label swaps'),
+ "E22": ('Anime Velocity / Glow Edit', 'velocity ramp / flash', 'slow build, explosive beat drops, eye close-ups', 'bass hit + whoosh on ramp peaks'),
+ "E23": ('Slowed + Reverb Aura Edit', 'flash cut / collage swap', 'looped flex clips, collage inserts, beat flashes', 'slowed phonk, hits on flash frames'),
+ "E24": ('Cinematic Character Aura Edit', 'hard cut / lightning flash', 'quote-led, dark scenes, power moments', 'deep braam / thunder under quote'),
+ "E25": ('Motivational Quote Anime Edit', 'hard cut on phrase', 'speech phrases drive cuts, glowing quote text', 'music swells under speech, hits on keywords'),
+ "E26": ('Funk AMV Duo Edit', 'eye-zoom / beat cut', 'name titles, duo contrast, funk groove cuts', 'Brazilian funk beat is the clock'),
+ "E27": ('Historical Painting Funk Edit', 'shake zoom / loop cut', 'framed painting pulses on beat over blurred bg', 'funk loop, kick = zoom pulse'),
+ "E28": ('Cinematic AMV Story Edit', 'dissolve / match cut', 'dialogue scenes, colour chapters, slow build', 'score-led, dialogue ducked under music'),
+ "E29": ('Long-Form Fight AMV Edit', 'hard cut / impact flash', 'rounds structure, dialogue breaks, final-round card', 'impacts on hits, silence before final blow'),
+ "E30": ('Game Loop Funk Edit', 'loop cut / neon flash', 'gameplay loops repeat with escalating effects', 'slowed funk loop drives effect swaps'),
+ "E31": ('Manga Panel Dark Edit', 'blur whip / shake cut', 'B&W panels, red-accent eyes, violent shake', 'dark phonk, hits on panel slams'),
+})
+
+_EDITING.update({
+ "E32": ('Cinematic Football Edit', 'hard cut / slow-mo replay', 'match moments build to goals, crowd peaks', 'anthem track, crowd under music'),
+ "E33": ('Car Phonk Edit', 'beat cut / whip', 'rolling shots, detail CUs, phonk groove', 'phonk kick = cut, engine under'),
+ "E34": ('Sad Multifandom Edit', 'dissolve / hard cut on lyric', 'many fandoms, one emotion, dialogue fragments', 'sad song, dialogue ducked low'),
+ "E35": ('Typography Lyrics Edit', 'kinetic type cut', 'words are the picture, scale/rotation per phrase', 'lyric timing is the clock'),
+ "E36": ('Velocity Dance Edit', 'velocity ramp zoom', 'scenes ramp in/out on dance beat, counters', 'dance track, ramps on beats'),
+ "E37": ('Sad Anime AMV Edit', 'dissolve / glow fade', 'emotional scenes, subtitle lines, blue grade', 'ballad, lines land on lyric'),
+ "E38": ("It's Just A Movie Sad Edit", 'hard cut / dissolve', 'iconic sad scenes chain, tiny subtitles', 'piano/sad song, dialogue fragments'),
+ "E39": ('Jumpstyle Phonk Anime Edit', 'flash / shake cut', 'very fast cuts, manga+anime mix, purple grade', 'jumpstyle kicks, hit = flash'),
+ "E40": ('Edit Audio Visualizer', 'loop pulse', 'one looping visual, title card, audio is product', 'slowed edit audio, loop seamless'),
+ "E41": ('Surreal Cars-in-Space Edit', 'slow dissolve / drift', 'cars floating in space, slow drift, dark', 'slowed ambient/phonk, sparse hits'),
+})
+
 def get(code):
     """Return the preset dict for a picker code like 'M5' or 'E9'."""
     code = str(code).strip().upper()
@@ -79,7 +108,7 @@ def get(code):
         n, tr, rhythm, sfx = _EDITING[code]
         return dict(code=code, kind="editing", name=n, transition=tr,
                     rhythm=rhythm, sfx_rule=sfx)
-    raise ValueError(f"unknown style code {code!r}; use M1-M20 or E1-E20")
+    raise ValueError(f"unknown style code {code!r}; use M1-M20 or E1-E41")
 
 def list_presets():
     """All picker codes with names, in menu order."""
@@ -146,3 +175,14 @@ def data_scene(cv, title, data, t, t0, rtl=None):
 
 HELPERS = {"M1": kinetic_title, "M2": swiss_title, "M5": neo_brutalist_card,
            "M6": flat_cards, "M19": data_scene}
+
+def helper_for(code):
+    """Drawing helper for ANY motion style M1-M20: fn(cv, t, t0) draws its
+    worked example scene (mgs/examples.py). Specialised helpers above remain
+    for M1/M2/M5/M6/M19 when building custom content."""
+    code = str(code).strip().upper()
+    if get(code)["kind"] != "motion":
+        raise ValueError(f"{code} is an editing style; see examples.editing_example()")
+    from . import examples
+    return lambda cv, t, t0, title=None, body=None: examples.motion_scene(
+        cv, code, t, t0, title=title, body=body)

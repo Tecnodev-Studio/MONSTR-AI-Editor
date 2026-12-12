@@ -1,16 +1,47 @@
 # Copyright 2026 Tecnodev Studio. Licensed under the Apache License 2.0 (see LICENSE).
 """audio.py - synthesized sound effects (no samples, no licences), voice/music mixing with ducking, beat detection."""
-import os, subprocess, tempfile
+import os, subprocess, tempfile, wave
 import numpy as np
-from scipy.signal import butter, sosfilt
-from scipy.io import wavfile
+try:  # scipy is OPTIONAL: numpy fallbacks below keep the toolkit light
+    from scipy.signal import butter, sosfilt
+    from scipy.io import wavfile
+    _SCIPY = True
+except Exception:
+    _SCIPY = False
+
+def _fft_filter(x, lo, hi):
+    X = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / SR)
+    m = ((f >= lo) & (f <= hi)).astype(float)
+    m = np.convolve(m, np.ones(9) / 9, 'same')  # soften edges
+    return np.fft.irfft(X * m, len(x))
+class _Wav:
+    @staticmethod
+    def read(path):
+        with wave.open(path) as w:
+            sr, n, ch, sw = w.getframerate(), w.getnframes(), w.getnchannels(), w.getsampwidth()
+            raw = w.readframes(n)
+        dt = {1: np.uint8, 2: np.int16, 4: np.int32}[sw]
+        v = np.frombuffer(raw, dt).astype(np.float32)
+        if sw == 1: v = (v - 128) * 256
+        if ch > 1: v = v.reshape(-1, ch).mean(1)
+        return sr, (v / 32768.0 if sw == 2 else v)
+    @staticmethod
+    def write(path, sr, data):
+        with wave.open(path, 'wb') as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+            w.writeframes(np.asarray(data, np.int16).tobytes())
+if not _SCIPY:
+    wavfile = _Wav
 
 SR = 44100
 _rng = np.random.default_rng(7)
 def _tt(d): return np.arange(int(SR * d)) / SR
-def _bp(x, lo, hi): return sosfilt(butter(2, [lo, min(hi, SR / 2 - 100)], 'band', fs=SR, output='sos'), x)
-def _hp(x, f): return sosfilt(butter(2, f, 'high', fs=SR, output='sos'), x)
-def _lp(x, f): return sosfilt(butter(2, f, 'low', fs=SR, output='sos'), x)
+def _bp(x, lo, hi):
+    return sosfilt(butter(2, [lo, min(hi, SR / 2 - 100)], 'band', fs=SR, output='sos'), x) if _SCIPY else _fft_filter(x, lo, hi)
+def _hp(x, f):
+    return sosfilt(butter(2, f, 'high', fs=SR, output='sos'), x) if _SCIPY else _fft_filter(x, f, SR / 2)
+def _lp(x, f):
+    return sosfilt(butter(2, f, 'low', fs=SR, output='sos'), x) if _SCIPY else _fft_filter(x, 0, f)
 
 def whoosh(d=0.4, f0=300, f1=4000):
     n = int(SR * d); out = np.zeros(n); noise = _rng.standard_normal(n); ch = 14; sz = n // ch
@@ -87,11 +118,24 @@ def envelope(v, fps, n_frames):
 
 def detect_beats(path, min_gap=0.25, sens=1.6):
     """onset times (s) of music, to cut/animate on the beat. Spectral-flux peak picking (free, offline)."""
-    from scipy.signal import find_peaks, stft
-    v = read_mono(path); f, t, Z = stft(v, SR, nperseg=1024, noverlap=512); P = np.abs(Z)
+    v = read_mono(path)
+    if _SCIPY:
+        from scipy.signal import find_peaks, stft
+        f, t, Z = stft(v, SR, nperseg=1024, noverlap=512); P = np.abs(Z)
+        flux = np.maximum(0, np.diff(np.log(P + 1e-6), axis=1)).sum(0)
+        th = flux.mean() + sens * flux.std()
+        pk, _ = find_peaks(flux, height=th, distance=max(1, int(min_gap * SR / 512)))
+        return [float(t[i + 1]) for i in pk]
+    hop, win = 512, np.hanning(1024)
+    frames = [np.abs(np.fft.rfft(v[i:i + 1024] * win)) for i in range(0, max(len(v) - 1024, 1), hop)]
+    P = np.array(frames).T
     flux = np.maximum(0, np.diff(np.log(P + 1e-6), axis=1)).sum(0)
-    th = flux.mean() + sens * flux.std(); pk, _ = find_peaks(flux, height=th, distance=max(1, int(min_gap * SR / 512)))
-    return [float(t[i + 1]) for i in pk]
+    th = flux.mean() + sens * flux.std(); pk, last = [], -10 ** 9
+    for i in range(1, len(flux) - 1):
+        if flux[i] > th and flux[i] >= flux[i - 1] and flux[i] >= flux[i + 1] \
+                and i - last >= max(1, int(min_gap * SR / hop)):
+            pk.append(i); last = i
+    return [float((i + 1) * hop / SR) for i in pk]
 
 def mix(events, duration, voice=None, music=None, music_gain=0.18, duck=0.65, sfx_gain=0.30, voice_gain=1.5, out='final_audio.wav', lead=0.08):
     """events=[(time, name|callable, gain)]. SFX land `lead` seconds early (feels in sync). Music is ducked under the voice.

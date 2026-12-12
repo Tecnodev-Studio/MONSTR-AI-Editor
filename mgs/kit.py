@@ -35,9 +35,13 @@ def safe_area():
 
 # ------------------------------------------------------------------ fonts
 _FONT_CANDIDATES = [
-    '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', '/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf',
+    # Arabic-capable first: DejaVu has NO Arabic glyphs (renders boxes).
     '/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf', '/usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf',
-    '/usr/share/fonts/opentype/noto/NotoSansArabic-Bold.ttf', '/usr/share/fonts/truetype/freefont/FreeSansBold.ttf',
+    '/usr/share/fonts/opentype/noto/NotoSansArabic-Bold.ttf',
+    '/usr/share/fonts/truetype/cairo/Cairo-Bold.ttf', '/usr/share/fonts/truetype/tajawal/Tajawal-Bold.ttf',
+    '/usr/share/fonts/truetype/amiri/Amiri-Bold.ttf', os.path.expanduser('~/.fonts/Cairo-Bold.ttf'),
+    '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', '/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf',
+    '/usr/share/fonts/truetype/freefont/FreeSansBold.ttf',
     'C:/Windows/Fonts/tahomabd.ttf', 'C:/Windows/Fonts/arialbd.ttf', 'C:/Windows/Fonts/segoeuib.ttf',
     '/System/Library/Fonts/Supplemental/Arial Bold.ttf', '/System/Library/Fonts/GeezaPro.ttc', '/Library/Fonts/Arial Bold.ttf']
 def find_font():
@@ -55,6 +59,14 @@ def font_path():
     if FONT is None: FONT = find_font()
     return FONT
 def has_raqm(): return bool(features.check('raqm'))
+def font_has_arabic(path=None):
+    """True if the font really has Arabic glyphs (not .notdef boxes)."""
+    try:
+        f = ImageFont.truetype(path or font_path(), 40)
+        a, b = f.getmask('ع'), f.getmask('\uffff')
+        return a.getbbox() is not None and (a.size != b.size or a.tobytes() != b.tobytes())
+    except Exception:
+        return False
 
 # ------------------------------------------------------------------ colour
 def lum(c):
