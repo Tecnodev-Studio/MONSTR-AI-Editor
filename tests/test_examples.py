@@ -3,7 +3,7 @@
 """Example tests: python tests/test_examples.py  (fast, no rendering).
 
 Every style must have a worked example an agent can look at: M1-M20 drawable
-scenes, E1-E20 concrete edit decision lists + drawable timeline strips.
+scenes, E1-E41 concrete edit decision lists + drawable timeline strips.
 """
 import os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, ROOT)
@@ -16,8 +16,8 @@ def ok(name, cond, extra=''):
     if not cond: FAILS.append(name)
 
 codes = examples.list_examples()
-ok('40 examples M1-M20 + E1-E20',
-   codes == [f'M{i}' for i in range(1, 21)] + [f'E{i}' for i in range(1, 21)])
+ok('61 examples M1-M20 + E1-E41',
+   codes == [f'M{i}' for i in range(1, 21)] + [f'E{i}' for i in range(1, 42)])
 K.set_canvas(1080, 1920)
 for code in codes:
     ex = examples.example_for(code)
@@ -53,7 +53,7 @@ for bad, fn in (('E9', lambda: examples.motion_scene(K.solid_bg((0, 0, 0)), 'E9'
     except ValueError:
         ok(f'wrong-kind {bad} raises', True)
 doc = open(os.path.join(ROOT, 'docs', 'examples.md'), encoding='utf-8').read()
-ok('docs/examples.md covers all 40', all(c in doc for c in codes))
+ok('docs/examples.md covers all 61', all(c in doc for c in codes))
 for g in ('motion_gallery', 'editing_gallery'):
     ok(f'gallery {g} exists', os.path.exists(os.path.join(ROOT, 'examples', g, 'project.py'))
        and os.path.exists(os.path.join(ROOT, 'examples', g, 'timing.json')))

@@ -12,7 +12,7 @@ def ok(name, cond, extra=''):
     if not cond: FAILS.append(name)
 
 codes = [c for c, _ in presets.list_presets()]
-ok('40 presets M1-M20 + E1-E20', codes == [f'M{i}' for i in range(1, 21)] + [f'E{i}' for i in range(1, 21)])
+ok('61 presets M1-M20 + E1-E41', codes == [f'M{i}' for i in range(1, 21)] + [f'E{i}' for i in range(1, 42)])
 for c in codes:
     p = presets.get(c)
     if p['kind'] == 'motion':
