@@ -2,7 +2,7 @@
 
 Since 3.0.0 the numbered picker is backed by code, not only documentation.
 `mgs/presets.py` contains a machine-readable preset for **every** style
-(M1-M20 motion design, E1-E20 editing): palette, easing, entrance/hold/
+(M1-M20 motion design, E1-E41 editing): palette, easing, entrance/hold/
 exit/stagger timing, transition family, caption treatment and the
 sound-landing rule. The most-used motion styles also have drawing helpers.
 
@@ -35,8 +35,8 @@ e = presets.get('E9')   # Retention: transition, rhythm, sfx_rule
 | M19 | `presets.data_scene(cv, title, data, t, t0)` | staged bar chart, direct labels |
 
 Demo project: `examples/style_presets_demo/` (one scene per helper).
-Worked examples for ALL 40 styles: `docs/examples.md` (`mgs/examples.py`).
-Tests: `python tests/test_presets.py` (all 40 presets + helpers draw).
+Worked examples for ALL 61 styles: `docs/examples.md` (`mgs/examples.py`).
+Tests: `python tests/test_presets.py`. `presets.helper_for(code)` returns a drawing helper for every motion style M1-M20.
 
 ## Honest scope
 Presets lock the style system and remove guesswork; they do not replace

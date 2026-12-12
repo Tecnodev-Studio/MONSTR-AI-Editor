@@ -100,7 +100,7 @@ do_not_copy: [exact text, logos, music, footage, character designs]
 ### 2.3 Map to the library, then adapt
 1. Match the fingerprint to the closest numbered styles in
    `docs/styles.md` (motion, M1-M20) and `docs/editing-styles.md`
-   (editing, E1-E20). The library recipe supplies the numbers the
+   (editing, E1-E41). The library recipe supplies the numbers the
    reference alone cannot prove (exact easing, durations, QC).
 2. Lock the adapted system in the project file: palette, type scale, shape
    language, easing/duration tokens, transition family, caption style,
@@ -155,7 +155,7 @@ no letter, treat it as a motion-design style (M) and confirm in one line.
 | M19 | Data Visualization | reports, growth stories, comparisons |
 | M20 | UI / Product Motion | apps, SaaS promos, tutorials, launches |
 
-### Video-editing styles (E1-E20) — `docs/editing-styles.md`
+### Video-editing styles (E1-E41) — `docs/editing-styles.md`
 | # | Style | Pick it for |
 |---|---|---|
 | E1 | Classical Continuity | invisible storytelling, film scenes |

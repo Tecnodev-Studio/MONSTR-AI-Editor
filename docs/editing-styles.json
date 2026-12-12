@@ -1,6 +1,6 @@
 {
   "name": "MONSTR AI Editor editing-style library",
-  "version": "2.1.0",
+  "version": "3.2.0",
   "license": "Apache-2.0",
   "rule": "Pick one primary editing style per video; default to the hard cut; transitions and SFX only with a stated meaning and timing. Full recipes, transition and SFX decision tables: docs/editing-styles.md",
   "styles": [
@@ -123,6 +123,216 @@
       "name": "ASMR / Slow Sensory Editing",
       "signature": "15-60s shots, 1-2s dissolves, no music/SFX, about -20 LUFS",
       "signature_transition": "long dissolve"
+    },
+    {
+      "id": "me-bro-duo-character-edit",
+      "code": "E21",
+      "name": "Me & Bro Duo Character Edit",
+      "signature": "Two characters labelled me:/bro: in red, alternating singles, then both cut out together on black under us:, glitch-slice transitions, velocity zooms, dark grade, aura outro.",
+      "signature_transition": "glitch slice / mask",
+      "rhythm": "alternate me:/bro: singles, then us: composite",
+      "sfx_rule": "phonk beat hits on label swaps",
+      "studied_from": "Me & Bro Fr | Dexter & Jane Edit — CLWD, 12s Short, 2.25M views, https://youtube.com/shorts/Q19JNO9GZEA"
+    },
+    {
+      "id": "anime-velocity-glow-edit",
+      "code": "E22",
+      "name": "Anime Velocity / Glow Edit",
+      "signature": "Neon outlined title text, extreme eye close-ups, glow/bloom grade, speed ramps into impacts, editor credit outro card.",
+      "signature_transition": "velocity ramp / flash",
+      "rhythm": "slow build, explosive beat drops, eye close-ups",
+      "sfx_rule": "bass hit + whoosh on ramp peaks",
+      "studied_from": "Toji Edit But it Took Me WAY too LONG to Make — Molob, 23s, https://youtube.com/watch?v=_iBFhb1RDDs"
+    },
+    {
+      "id": "slowed-reverb-aura-edit",
+      "code": "E23",
+      "name": "Slowed + Reverb Aura Edit",
+      "signature": "Slowed+reverb track, luxury/flex imagery (cars, money), fake-collage inserts, white flash frames, name watermark repeated.",
+      "signature_transition": "flash cut / collage swap",
+      "rhythm": "looped flex clips, collage inserts, beat flashes",
+      "sfx_rule": "slowed phonk, hits on flash frames",
+      "studied_from": "BLUFF (SLOWED + REVERB) MrBeast Edit — Onimai, 104s, https://youtube.com/watch?v=K5f7RE-N-r8"
+    },
+    {
+      "id": "cinematic-character-aura-edit",
+      "code": "E24",
+      "name": "Cinematic Character Aura Edit",
+      "signature": "Movie scenes graded dark and teal, a spoken quote as spine, B&W inserts, lightning/flash accents, helmet/face reveal on the line's peak.",
+      "signature_transition": "hard cut / lightning flash",
+      "rhythm": "quote-led, dark scenes, power moments",
+      "sfx_rule": "deep braam / thunder under quote",
+      "studied_from": "Hell answers to me... Doom x Iron Man 4k Edit — Montag, 49s, https://youtube.com/watch?v=6QzRB7g1JNU"
+    },
+    {
+      "id": "motivational-quote-anime-edit",
+      "code": "E25",
+      "name": "Motivational Quote Anime Edit",
+      "signature": "Character speech subtitled as glowing kinetic text, each phrase a new clip, warm grade, emotional payoff shot held longer.",
+      "signature_transition": "hard cut on phrase",
+      "rhythm": "speech phrases drive cuts, glowing quote text",
+      "sfx_rule": "music swells under speech, hits on keywords",
+      "studied_from": "The GREATEST motivational Todo Aoi edit — Auola Edits, 64s, https://youtube.com/watch?v=-BjLrq7xlYQ"
+    },
+    {
+      "id": "funk-amv-duo-edit",
+      "code": "E26",
+      "name": "Funk AMV Duo Edit",
+      "signature": "Duo framed as rivals/brothers: name title cards per character, eye close-up zooms, teal grade, cuts locked to funk groove.",
+      "signature_transition": "eye-zoom / beat cut",
+      "rhythm": "name titles, duo contrast, funk groove cuts",
+      "sfx_rule": "Brazilian funk beat is the clock",
+      "studied_from": "Sasuke X Itachi - FUNK TAKA [Edit/AMV] — Zyper, 31s, https://youtube.com/watch?v=pdoRUF26iok"
+    },
+    {
+      "id": "historical-painting-funk-edit",
+      "code": "E27",
+      "name": "Historical Painting Funk Edit",
+      "signature": "Classical paintings/film stills in a white frame over a blurred enlarged copy of themselves, shake/zoom pulse on every kick, meme intro clip.",
+      "signature_transition": "shake zoom / loop cut",
+      "rhythm": "framed painting pulses on beat over blurred bg",
+      "sfx_rule": "funk loop, kick = zoom pulse",
+      "studied_from": "FUNK LOADING | NAPOLEON EDIT — Chalupa, 94s, https://youtube.com/watch?v=IdjPFOHCuhE"
+    },
+    {
+      "id": "cinematic-amv-story-edit",
+      "code": "E28",
+      "name": "Cinematic AMV Story Edit",
+      "signature": "'X presents' title card, dialogue subtitles as story spine, colour-coded chapters (blue/red), entrance reveal as climax.",
+      "signature_transition": "dissolve / match cut",
+      "rhythm": "dialogue scenes, colour chapters, slow build",
+      "sfx_rule": "score-led, dialogue ducked under music",
+      "studied_from": "JJK S3 Yuta's Entrance - LOUCURA LETAL [Edit/AMV] — Blubz, 42s, https://youtube.com/watch?v=4ndPFh0fmRs"
+    },
+    {
+      "id": "long-form-fight-amv-edit",
+      "code": "E29",
+      "name": "Long-Form Fight AMV Edit",
+      "signature": "Full fight narrative: introductions, dialogue, rounds, 'FINAL ROUND' card, thanks-for-watching outro; subtitles throughout.",
+      "signature_transition": "hard cut / impact flash",
+      "rhythm": "rounds structure, dialogue breaks, final-round card",
+      "sfx_rule": "impacts on hits, silence before final blow",
+      "studied_from": "I spent 40+ Hours On this Gojo Vs Toji Edit — Ritveek, 95s, https://youtube.com/watch?v=D3sMwLmNNF0"
+    },
+    {
+      "id": "game-loop-funk-edit",
+      "code": "E30",
+      "name": "Game Loop Funk Edit",
+      "signature": "Game scenes looped seamlessly, neon outline/glow versions alternate with clean versions, heart/emblem inserts, effect intensity escalates per loop.",
+      "signature_transition": "loop cut / neon flash",
+      "rhythm": "gameplay loops repeat with escalating effects",
+      "sfx_rule": "slowed funk loop drives effect swaps",
+      "studied_from": "BREGA DO SANS (SLOWED + REVERB) Sans Edit — Yoriichi, 120s, https://youtube.com/watch?v=MFzzkq_9Wjk"
+    },
+    {
+      "id": "manga-panel-dark-edit",
+      "code": "E31",
+      "name": "Manga Panel Dark Edit",
+      "signature": "Black-and-white manga panels with selective red (eyes/blood), heavy shake and motion-blur whips between panels, vignette, dark grade.",
+      "signature_transition": "blur whip / shake cut",
+      "rhythm": "B&W panels, red-accent eyes, violent shake",
+      "sfx_rule": "dark phonk, hits on panel slams",
+      "studied_from": "DECAPITEKK (slowed) x JIU JI TAE EDIT TikTok Version — Roydzen, 111s, https://youtube.com/watch?v=cJQ8EXOGTXk"
+    },
+    {
+      "id": "cinematic-football-edit",
+      "code": "E32",
+      "name": "Cinematic Football Edit",
+      "signature": "Tournament moments as cinema: player faces, crowd waves, goals at full speed then slow replay, anthem track carries emotion.",
+      "signature_transition": "hard cut / slow-mo replay",
+      "rhythm": "match moments build to goals, crowd peaks",
+      "sfx_rule": "anthem track, crowd under music",
+      "studied_from": "FIFA World Cup Best Moments Love Me Again (4K Football Edit) — Aedits, 232s, https://youtube.com/watch?v=o0XuZ_ky2y8"
+    },
+    {
+      "id": "car-phonk-edit",
+      "code": "E33",
+      "name": "Car Phonk Edit",
+      "signature": "Low rolling car shots, wheel/light detail close-ups, dark grade, cuts on phonk kicks, tunnel/night section.",
+      "signature_transition": "beat cut / whip",
+      "rhythm": "rolling shots, detail CUs, phonk groove",
+      "sfx_rule": "phonk kick = cut, engine under",
+      "studied_from": "OGRYZEK - AURA (CAR VIDEO EDIT) — Phonk Time, 115s, https://youtube.com/watch?v=VtUVZqYlsFk"
+    },
+    {
+      "id": "sad-multifandom-edit",
+      "code": "E34",
+      "name": "Sad Multifandom Edit",
+      "signature": "Scenes from many shows/films unified by one emotion and desaturated grade; dialogue fragments subtitled small.",
+      "signature_transition": "dissolve / hard cut on lyric",
+      "rhythm": "many fandoms, one emotion, dialogue fragments",
+      "sfx_rule": "sad song, dialogue ducked low",
+      "studied_from": "sad multifandom | i will always love you — cengiz, 348s, https://youtube.com/watch?v=o9SznnTCsJs"
+    },
+    {
+      "id": "typography-lyrics-edit",
+      "code": "E35",
+      "name": "Typography Lyrics Edit",
+      "signature": "Black background, lyrics as kinetic typography: words scale, rotate, tile and slam in sync with singing; 2-3 accent colours.",
+      "signature_transition": "kinetic type cut",
+      "rhythm": "words are the picture, scale/rotation per phrase",
+      "sfx_rule": "lyric timing is the clock",
+      "studied_from": "we both reached for the gun || typography edit — venushoyo, 66s, https://youtube.com/watch?v=Eq0ddl7RFCs"
+    },
+    {
+      "id": "velocity-dance-edit",
+      "code": "E36",
+      "name": "Velocity Dance Edit",
+      "signature": "Movie/TV scenes velocity-ramped: slow push then whip zoom out on beat, glowing counters/numbers as graphic accents.",
+      "signature_transition": "velocity ramp zoom",
+      "rhythm": "scenes ramp in/out on dance beat, counters",
+      "sfx_rule": "dance track, ramps on beats",
+      "studied_from": "One Dance - Velocity Edit — Mr.Nobody, 43s, https://youtube.com/watch?v=Sj-NVH42-Bk"
+    },
+    {
+      "id": "sad-anime-amv-edit",
+      "code": "E37",
+      "name": "Sad Anime AMV Edit",
+      "signature": "Blue/teal grade, glowing subtitle lines, close faces and symbolic objects, slow dissolves, title-word card near climax.",
+      "signature_transition": "dissolve / glow fade",
+      "rhythm": "emotional scenes, subtitle lines, blue grade",
+      "sfx_rule": "ballad, lines land on lyric",
+      "studied_from": "The Saddest Anime Edit You'll Ever See - Daylight — shenhe, 121s, https://youtube.com/watch?v=aUwLhrzlduA"
+    },
+    {
+      "id": "it-s-just-a-movie-sad-edit",
+      "code": "E38",
+      "name": "It's Just A Movie Sad Edit",
+      "signature": "Chain of famous emotional film scenes, natural grade slightly desaturated, tiny centred subtitles, no effects - restraint is the style.",
+      "signature_transition": "hard cut / dissolve",
+      "rhythm": "iconic sad scenes chain, tiny subtitles",
+      "sfx_rule": "piano/sad song, dialogue fragments",
+      "studied_from": "it's just a movie — Dieter, 288s, https://youtube.com/watch?v=iFjRhmK1PYo"
+    },
+    {
+      "id": "jumpstyle-phonk-anime-edit",
+      "code": "E39",
+      "name": "Jumpstyle Phonk Anime Edit",
+      "signature": "Extremely fast cutting (~1 cut/sec), anime and manga frames mixed, purple/black grade, white flash frames, shake on kicks.",
+      "signature_transition": "flash / shake cut",
+      "rhythm": "very fast cuts, manga+anime mix, purple grade",
+      "sfx_rule": "jumpstyle kicks, hit = flash",
+      "studied_from": "HEAVENLY JUMPSTYLE [PHONK EDIT] — Overtaker, 116s, https://youtube.com/watch?v=3qC99gRycV8"
+    },
+    {
+      "id": "edit-audio-visualizer",
+      "code": "E40",
+      "name": "Edit Audio Visualizer",
+      "signature": "Audio-first video: single looping background visual with song title card, subtle pulse/lightning accents; made to be reused by other editors.",
+      "signature_transition": "loop pulse",
+      "rhythm": "one looping visual, title card, audio is product",
+      "sfx_rule": "slowed edit audio, loop seamless",
+      "studied_from": "E.T. (Slowed) - Katy Perry [Edit Audio] — HanEditx, 59s, https://youtube.com/watch?v=Rmp9QX2yka0"
+    },
+    {
+      "id": "surreal-cars-in-space-edit",
+      "code": "E41",
+      "name": "Surreal Cars-in-Space Edit",
+      "signature": "Cars composited floating over Earth/space, slow drifting camera, dark grade with rim light, logo emblem insert, dreamlike pacing.",
+      "signature_transition": "slow dissolve / drift",
+      "rhythm": "cars floating in space, slow drift, dark",
+      "sfx_rule": "slowed ambient/phonk, sparse hits",
+      "studied_from": "VISION - Slowed (Cars in space edit) TikTok Trend — MYTX, 145s, https://youtube.com/watch?v=QirLpL3bMQo"
     }
   ]
 }

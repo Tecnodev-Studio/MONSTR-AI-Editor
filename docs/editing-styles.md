@@ -78,7 +78,7 @@ This library is separate from the 20 motion-graphics design styles in
 
 ---
 
-## The 20 styles
+## The 20 core styles (E1-E20)
 
 ### 1. Classical Continuity Editing (Hollywood / invisible editing)
 - **Aliases:** continuity system, invisible editing. **Origin/use:** dominant Hollywood narrative system; keeps space/time/action consistent so cuts go unnoticed [Descript]. Modern feature ASL ≈4.3 s (1990–2015) vs 10.5 s (1930–55); action ≈3.5 s, drama ≈5 s [Cutting 2016 via Bransford].
@@ -307,6 +307,161 @@ This library is separate from the 20 motion-graphics design styles in
 - **Wedding/event highlight:** 3–5 min; spoken spine first (vows/speeches radio edit 8–15 lines), then picture; prep→ceremony→portraits→speeches→party→send-off; ASL 2–4 s, emotional holds 4–6 s, party 1–2 s; J-cut vows 0.5–1.5 s, cover speech joins with B-roll, song ducks under speech. Sources: https://www.afterrushes.com/guides/wedding-highlight-film/highlight-film-structure/ · https://wedit.video/how-to-structure-a-wedding-highlight-film/
 
 ---
+
+## Edit-culture styles E21-E31 (studied from YouTube EDIT videos, 2026-12-12)
+
+These eleven styles come from analysing real EDIT videos frame by frame (contact sheets + cut detection): the reference Short the user sent plus ten videos found by searching YouTube for EDIT. Copyright rule: copy the style system (structure, transitions, text treatment, sound landings), never the footage, music or artwork. Worked EDL examples: `mgs/examples.py`, catalog `docs/examples.md`.
+
+### 21. Me & Bro Duo Character Edit (E21)
+- **Studied from:** Me & Bro Fr | Dexter & Jane Edit — CLWD, 12s Short, 2.25M views, https://youtube.com/shorts/Q19JNO9GZEA
+- **Signature:** Two characters labelled me:/bro: in red, alternating singles, then both cut out together on black under us:, glitch-slice transitions, velocity zooms, dark grade, aura outro.
+- **Transition family:** glitch slice / mask; **rhythm:** alternate me:/bro: singles, then us: composite; **sound:** phonk beat hits on label swaps.
+- **Recipe:** 0-55%: alternate single-character clips 0.6-1.8s, red lowercase label (me:/bro:) same screen spot, cut/glitch on beat. 55-80%: both characters cut out facing each other on black, label becomes us:, mask/zoom transitions. 80-100%: dark 'aura' clips, faster cuts, flash frames. Watermark small, centred low.
+- **Avoid:** copying the source footage/music; flashes at/above 3 per second; labels/text changing position between cuts.
+
+### 22. Anime Velocity / Glow Edit (E22)
+- **Studied from:** Toji Edit But it Took Me WAY too LONG to Make — Molob, 23s, https://youtube.com/watch?v=_iBFhb1RDDs
+- **Signature:** Neon outlined title text, extreme eye close-ups, glow/bloom grade, speed ramps into impacts, editor credit outro card.
+- **Transition family:** velocity ramp / flash; **rhythm:** slow build, explosive beat drops, eye close-ups; **sound:** bass hit + whoosh on ramp peaks.
+- **Recipe:** Open on outlined neon title over character. Alternate calm portrait (slow zoom) with violent action on the drop: ramp 200%->40% into impact frame, flash 2-3 frames, shake. Eye CU before each drop. End with 'edited by' credit card.
+- **Avoid:** copying the source footage/music; flashes at/above 3 per second; labels/text changing position between cuts.
+
+### 23. Slowed + Reverb Aura Edit (E23)
+- **Studied from:** BLUFF (SLOWED + REVERB) MrBeast Edit — Onimai, 104s, https://youtube.com/watch?v=K5f7RE-N-r8
+- **Signature:** Slowed+reverb track, luxury/flex imagery (cars, money), fake-collage inserts, white flash frames, name watermark repeated.
+- **Transition family:** flash cut / collage swap; **rhythm:** looped flex clips, collage inserts, beat flashes; **sound:** slowed phonk, hits on flash frames.
+- **Recipe:** Loop 4-6 flex clips; every beat gets a flash frame or collage insert swap. Keep one colour grade (cold blue) across sources. Name tag appears as graphic element, not caption. Structure repeats with the loop, variation from inserts.
+- **Avoid:** copying the source footage/music; flashes at/above 3 per second; labels/text changing position between cuts.
+
+### 24. Cinematic Character Aura Edit (E24)
+- **Studied from:** Hell answers to me... Doom x Iron Man 4k Edit — Montag, 49s, https://youtube.com/watch?v=6QzRB7g1JNU
+- **Signature:** Movie scenes graded dark and teal, a spoken quote as spine, B&W inserts, lightning/flash accents, helmet/face reveal on the line's peak.
+- **Transition family:** hard cut / lightning flash; **rhythm:** quote-led, dark scenes, power moments; **sound:** deep braam / thunder under quote.
+- **Recipe:** Build around one quote: line fragments over rising scenes, cut harder as voice rises. Mix colour, B&W and silhouette. Reveal shot lands exactly on the quote's key word with a flash/braam. End on emblem/helmet CU.
+- **Avoid:** copying the source footage/music; flashes at/above 3 per second; labels/text changing position between cuts.
+
+### 25. Motivational Quote Anime Edit (E25)
+- **Studied from:** The GREATEST motivational Todo Aoi edit — Auola Edits, 64s, https://youtube.com/watch?v=-BjLrq7xlYQ
+- **Signature:** Character speech subtitled as glowing kinetic text, each phrase a new clip, warm grade, emotional payoff shot held longer.
+- **Transition family:** hard cut on phrase; **rhythm:** speech phrases drive cuts, glowing quote text; **sound:** music swells under speech, hits on keywords.
+- **Recipe:** Transcribe the speech; one clip per phrase, glowing keyword text synced to the spoken word. Escalate clip intensity with the speech. Hold the payoff reaction 2-3s. Music ducks under voice, swells in gaps.
+- **Avoid:** copying the source footage/music; flashes at/above 3 per second; labels/text changing position between cuts.
+
+### 26. Funk AMV Duo Edit (E26)
+- **Studied from:** Sasuke X Itachi - FUNK TAKA [Edit/AMV] — Zyper, 31s, https://youtube.com/watch?v=pdoRUF26iok
+- **Signature:** Duo framed as rivals/brothers: name title cards per character, eye close-up zooms, teal grade, cuts locked to funk groove.
+- **Transition family:** eye-zoom / beat cut; **rhythm:** name titles, duo contrast, funk groove cuts; **sound:** Brazilian funk beat is the clock.
+- **Recipe:** Intro card poses the duo question. Introduce each character with a name title + signature clip. Alternate them on groove bars; eye CU zoom before the drop. Final sequence intercuts both faster until logo/watermark out.
+- **Avoid:** copying the source footage/music; flashes at/above 3 per second; labels/text changing position between cuts.
+
+### 27. Historical Painting Funk Edit (E27)
+- **Studied from:** FUNK LOADING | NAPOLEON EDIT — Chalupa, 94s, https://youtube.com/watch?v=IdjPFOHCuhE
+- **Signature:** Classical paintings/film stills in a white frame over a blurred enlarged copy of themselves, shake/zoom pulse on every kick, meme intro clip.
+- **Transition family:** shake zoom / loop cut; **rhythm:** framed painting pulses on beat over blurred bg; **sound:** funk loop, kick = zoom pulse.
+- **Recipe:** Frame the artwork (white border) over its own blurred zoom as background. Pulse scale 100->106% + slight shake on each kick. Swap artwork every 2-4 bars. A short meme/context clip opens and returns as a loop point.
+- **Avoid:** copying the source footage/music; flashes at/above 3 per second; labels/text changing position between cuts.
+
+### 28. Cinematic AMV Story Edit (E28)
+- **Studied from:** JJK S3 Yuta's Entrance - LOUCURA LETAL [Edit/AMV] — Blubz, 42s, https://youtube.com/watch?v=4ndPFh0fmRs
+- **Signature:** 'X presents' title card, dialogue subtitles as story spine, colour-coded chapters (blue/red), entrance reveal as climax.
+- **Transition family:** dissolve / match cut; **rhythm:** dialogue scenes, colour chapters, slow build; **sound:** score-led, dialogue ducked under music.
+- **Recipe:** Open with presents/title card. Tell a mini-story: dialogue lines subtitled, each chapter one colour grade. Withhold the hero; entrance shot is the climax on the music peak. Logo outro.
+- **Avoid:** copying the source footage/music; flashes at/above 3 per second; labels/text changing position between cuts.
+
+### 29. Long-Form Fight AMV Edit (E29)
+- **Studied from:** I spent 40+ Hours On this Gojo Vs Toji Edit — Ritveek, 95s, https://youtube.com/watch?v=D3sMwLmNNF0
+- **Signature:** Full fight narrative: introductions, dialogue, rounds, 'FINAL ROUND' card, thanks-for-watching outro; subtitles throughout.
+- **Transition family:** hard cut / impact flash; **rhythm:** rounds structure, dialogue breaks, final-round card; **sound:** impacts on hits, silence before final blow.
+- **Recipe:** Structure like a match: intros with name/quote, round 1 exchanges, dialogue breather, round 2 escalation, final-round card, finishing sequence, outro. Impact flash on landed hits; keep geography readable between exchanges.
+- **Avoid:** copying the source footage/music; flashes at/above 3 per second; labels/text changing position between cuts.
+
+### 30. Game Loop Funk Edit (E30)
+- **Studied from:** BREGA DO SANS (SLOWED + REVERB) Sans Edit — Yoriichi, 120s, https://youtube.com/watch?v=MFzzkq_9Wjk
+- **Signature:** Game scenes looped seamlessly, neon outline/glow versions alternate with clean versions, heart/emblem inserts, effect intensity escalates per loop.
+- **Transition family:** loop cut / neon flash; **rhythm:** gameplay loops repeat with escalating effects; **sound:** slowed funk loop drives effect swaps.
+- **Recipe:** Pick a 4-8s gameplay loop that cuts seamlessly. Each repeat adds a layer: neon outline, colour inversion, shake, emblem insert. Sync effect swaps to the loop's beat. End by returning to the clean loop.
+- **Avoid:** copying the source footage/music; flashes at/above 3 per second; labels/text changing position between cuts.
+
+### 31. Manga Panel Dark Edit (E31)
+- **Studied from:** DECAPITEKK (slowed) x JIU JI TAE EDIT TikTok Version — Roydzen, 111s, https://youtube.com/watch?v=cJQ8EXOGTXk
+- **Signature:** Black-and-white manga panels with selective red (eyes/blood), heavy shake and motion-blur whips between panels, vignette, dark grade.
+- **Transition family:** blur whip / shake cut; **rhythm:** B&W panels, red-accent eyes, violent shake; **sound:** dark phonk, hits on panel slams.
+- **Recipe:** Use manga panels as shots: slow push-in, then blur-whip to next panel on the beat with shake. Keep B&W; colour only the accent (red eyes). Panel slam = bass hit. Alternate wide panel / face CU for rhythm.
+- **Avoid:** copying the source footage/music; flashes at/above 3 per second; labels/text changing position between cuts.
+
+## More edit-culture styles E32-E41 (studied 2026-12-12, second EDIT search)
+
+Ten more styles from a second YouTube EDIT search (football, car phonk, sad, lyrics, velocity, anime, movie, jumpstyle, edit-audio, surreal trends), analysed frame by frame. Copy the system, never the footage/music.
+
+### 32. Cinematic Football Edit (E32)
+- **Studied from:** FIFA World Cup Best Moments Love Me Again (4K Football Edit) — Aedits, 232s, https://youtube.com/watch?v=o0XuZ_ky2y8
+- **Signature:** Tournament moments as cinema: player faces, crowd waves, goals at full speed then slow replay, anthem track carries emotion.
+- **Transition family:** hard cut / slow-mo replay; **rhythm:** match moments build to goals, crowd peaks; **sound:** anthem track, crowd under music.
+- **Recipe:** Alternate face CU / crowd / play wide. Goals full speed first, slow-mo replay on the lyric peak. Build section by section toward final celebration. Grade warm, slight slow zooms on faces.
+- **Avoid:** copying source footage/music; flashes at/above 3 per second.
+
+### 33. Car Phonk Edit (E33)
+- **Studied from:** OGRYZEK - AURA (CAR VIDEO EDIT) — Phonk Time, 115s, https://youtube.com/watch?v=VtUVZqYlsFk
+- **Signature:** Low rolling car shots, wheel/light detail close-ups, dark grade, cuts on phonk kicks, tunnel/night section.
+- **Transition family:** beat cut / whip; **rhythm:** rolling shots, detail CUs, phonk groove; **sound:** phonk kick = cut, engine under.
+- **Recipe:** Shoot/edit low angles: front 3/4 rolling, wheel CU, rear light CU. Cut on kicks, whip between angles of same car. Darken grade, keep one accent colour (car paint). Night/tunnel finale.
+- **Avoid:** copying source footage/music; flashes at/above 3 per second.
+
+### 34. Sad Multifandom Edit (E34)
+- **Studied from:** sad multifandom | i will always love you — cengiz, 348s, https://youtube.com/watch?v=o9SznnTCsJs
+- **Signature:** Scenes from many shows/films unified by one emotion and desaturated grade; dialogue fragments subtitled small.
+- **Transition family:** dissolve / hard cut on lyric; **rhythm:** many fandoms, one emotion, dialogue fragments; **sound:** sad song, dialogue ducked low.
+- **Recipe:** Pick scenes by emotion, not plot. One desaturated grade unifies sources. Dialogue fragments appear as small subtitles, ducked under song. Dissolves in verses, hard cuts on chorus lines.
+- **Avoid:** copying source footage/music; flashes at/above 3 per second.
+
+### 35. Typography Lyrics Edit (E35)
+- **Studied from:** we both reached for the gun || typography edit — venushoyo, 66s, https://youtube.com/watch?v=Eq0ddl7RFCs
+- **Signature:** Black background, lyrics as kinetic typography: words scale, rotate, tile and slam in sync with singing; 2-3 accent colours.
+- **Transition family:** kinetic type cut; **rhythm:** words are the picture, scale/rotation per phrase; **sound:** lyric timing is the clock.
+- **Recipe:** One phrase per composition. Keyword gets scale/colour; repeated words tile the screen. Rotate/stack words to show rhythm. No footage needed; type motion carries energy.
+- **Avoid:** copying source footage/music; flashes at/above 3 per second.
+
+### 36. Velocity Dance Edit (E36)
+- **Studied from:** One Dance - Velocity Edit — Mr.Nobody, 43s, https://youtube.com/watch?v=Sj-NVH42-Bk
+- **Signature:** Movie/TV scenes velocity-ramped: slow push then whip zoom out on beat, glowing counters/numbers as graphic accents.
+- **Transition family:** velocity ramp zoom; **rhythm:** scenes ramp in/out on dance beat, counters; **sound:** dance track, ramps on beats.
+- **Recipe:** Each clip: start slow (40%), ramp to 200%+ zoom on the beat, cut mid-motion to next scene matching direction. Keep motion direction consistent. Numbers/graphics flash as accents only.
+- **Avoid:** copying source footage/music; flashes at/above 3 per second.
+
+### 37. Sad Anime AMV Edit (E37)
+- **Studied from:** The Saddest Anime Edit You'll Ever See - Daylight — shenhe, 121s, https://youtube.com/watch?v=aUwLhrzlduA
+- **Signature:** Blue/teal grade, glowing subtitle lines, close faces and symbolic objects, slow dissolves, title-word card near climax.
+- **Transition family:** dissolve / glow fade; **rhythm:** emotional scenes, subtitle lines, blue grade; **sound:** ballad, lines land on lyric.
+- **Recipe:** Choose quiet scenes: faces, hands, objects. Subtitle the emotional lines with glow. Dissolve slowly; hard cut only at climax word card. End on logo/emblem fade.
+- **Avoid:** copying source footage/music; flashes at/above 3 per second.
+
+### 38. It's Just A Movie Sad Edit (E38)
+- **Studied from:** it's just a movie — Dieter, 288s, https://youtube.com/watch?v=iFjRhmK1PYo
+- **Signature:** Chain of famous emotional film scenes, natural grade slightly desaturated, tiny centred subtitles, no effects - restraint is the style.
+- **Transition family:** hard cut / dissolve; **rhythm:** iconic sad scenes chain, tiny subtitles; **sound:** piano/sad song, dialogue fragments.
+- **Recipe:** Let scenes play longer (4-8s). Tiny subtitles, no zooms or flashes. Order scenes as emotional escalation. Music continuous; dialogue fragments only at peaks.
+- **Avoid:** copying source footage/music; flashes at/above 3 per second.
+
+### 39. Jumpstyle Phonk Anime Edit (E39)
+- **Studied from:** HEAVENLY JUMPSTYLE [PHONK EDIT] — Overtaker, 116s, https://youtube.com/watch?v=3qC99gRycV8
+- **Signature:** Extremely fast cutting (~1 cut/sec), anime and manga frames mixed, purple/black grade, white flash frames, shake on kicks.
+- **Transition family:** flash / shake cut; **rhythm:** very fast cuts, manga+anime mix, purple grade; **sound:** jumpstyle kicks, hit = flash.
+- **Recipe:** Cut on every kick; alternate anime frame / manga panel / B&W frame. Flash frame on strongest hits (keep <3 flashes/sec). Shake decays fast. Eye CU before drops.
+- **Avoid:** copying source footage/music; flashes at/above 3 per second.
+
+### 40. Edit Audio Visualizer (E40)
+- **Studied from:** E.T. (Slowed) - Katy Perry [Edit Audio] — HanEditx, 59s, https://youtube.com/watch?v=Rmp9QX2yka0
+- **Signature:** Audio-first video: single looping background visual with song title card, subtle pulse/lightning accents; made to be reused by other editors.
+- **Transition family:** loop pulse; **rhythm:** one looping visual, title card, audio is product; **sound:** slowed edit audio, loop seamless.
+- **Recipe:** One seamless loop visual (6-10s), title + 'audio edit' text fixed. Accents pulse on beats only. Audio loop point must be inaudible. Credit original song.
+- **Avoid:** copying source footage/music; flashes at/above 3 per second.
+
+### 41. Surreal Cars-in-Space Edit (E41)
+- **Studied from:** VISION - Slowed (Cars in space edit) TikTok Trend — MYTX, 145s, https://youtube.com/watch?v=QirLpL3bMQo
+- **Signature:** Cars composited floating over Earth/space, slow drifting camera, dark grade with rim light, logo emblem insert, dreamlike pacing.
+- **Transition family:** slow dissolve / drift; **rhythm:** cars floating in space, slow drift, dark; **sound:** slowed ambient/phonk, sparse hits.
+- **Recipe:** Composite car cutouts over space plates; slow drift/rotation, rim light sells it. Dissolve between cars. Sparse cuts (4-8s). Emblem/logo insert as chapter mark.
+- **Avoid:** copying source footage/music; flashes at/above 3 per second.
 
 ## Comparison table
 
