@@ -10,3 +10,7 @@
 - **Neon tech** (navy/cyan/orange, lightning + bloom): `examples/data_story`, `examples/kinetic_type`.
 - **Whiteboard explainer** (white bg, marker strokes, karaoke captions, 16:9): `examples/whiteboard`.
 Show palette options with the robot/title on each background and let the user choose; keep their pick.
+
+
+## Choosing a style for a new video
+Use the 20 documented professional styles in `docs/styles.md` (machine-readable tokens in `docs/styles.json`): pick one primary style, lock its palette/type/easing/transition system before building, and run that style's QC checks on stills and on the final contact sheet.

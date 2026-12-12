@@ -1,0 +1,168 @@
+{
+  "name": "MONSTR AI Editor style library",
+  "version": "2.0.0",
+  "license": "Apache-2.0",
+  "rule": "Pick one primary style per video; a second style only as a deliberate accent. Full recipes and sources: docs/styles.md",
+  "styles": [
+    {
+      "id": "kinetic-typography",
+      "name": "Kinetic Typography",
+      "energy": "high",
+      "best_for": "claims, lyrics, manifestos, silent social",
+      "primary_easing": "easeOutExpo",
+      "motion_signature": "word reveals synced to voice; keyword punch; hold for reading"
+    },
+    {
+      "id": "swiss-international-typographic",
+      "name": "Swiss / International Typographic Style",
+      "energy": "low",
+      "best_for": "institutions, editorial, finance, data",
+      "primary_easing": "easeInOutCubic",
+      "motion_signature": "grid-axis slides and wipes; no rotation or bounce"
+    },
+    {
+      "id": "bauhaus",
+      "name": "Bauhaus",
+      "energy": "medium",
+      "best_for": "arts, festivals, architecture, identity",
+      "primary_easing": "easeInOutCubic",
+      "motion_signature": "geometric shapes assemble on the beat in 90-degree steps"
+    },
+    {
+      "id": "memphis-design",
+      "name": "Memphis Design",
+      "energy": "high",
+      "best_for": "youth, music, playful brands",
+      "primary_easing": "backOut",
+      "motion_signature": "confetti shapes pop in at odd angles; squiggle draw-on"
+    },
+    {
+      "id": "neo-brutalism",
+      "name": "Neo-Brutalism",
+      "energy": "high",
+      "best_for": "startups, creator tools, portfolios",
+      "primary_easing": "easeOutExpo",
+      "motion_signature": "bordered cards slam in; hard offset shadows, zero blur"
+    },
+    {
+      "id": "flat-design",
+      "name": "Flat Design / Flat Vector",
+      "energy": "medium",
+      "best_for": "explainers, onboarding, education",
+      "primary_easing": "backOut",
+      "motion_signature": "pop-ins, squash-and-stretch, scene builds piece by piece"
+    },
+    {
+      "id": "isometric-illustration",
+      "name": "Isometric Illustration",
+      "energy": "low-medium",
+      "best_for": "systems, platforms, logistics, cities",
+      "primary_easing": "easeOutCubic",
+      "motion_signature": "blocks rise on iso axes; packets travel along paths"
+    },
+    {
+      "id": "parallax-2-5d",
+      "name": "2.5D Parallax",
+      "energy": "low",
+      "best_for": "photo film, documentary, product hero",
+      "primary_easing": "easeInOutCubic",
+      "motion_signature": "multiplane camera move; layer speed inverse to depth"
+    },
+    {
+      "id": "liquid-motion",
+      "name": "Liquid Motion",
+      "energy": "medium-high",
+      "best_for": "logos, transitions, beauty, drinks",
+      "primary_easing": "easeInOutCubic",
+      "motion_signature": "gooey blobs merge/split with elastic wobble"
+    },
+    {
+      "id": "morphing",
+      "name": "Morphing",
+      "energy": "medium",
+      "best_for": "logo reveals, icon systems, concept change",
+      "primary_easing": "easeInOutCubic",
+      "motion_signature": "continuous point-matched shape transformation, no cuts"
+    },
+    {
+      "id": "cel-frame-by-frame",
+      "name": "Frame-by-Frame Cel Animation",
+      "energy": "medium-high",
+      "best_for": "character, mascot, music, nostalgia",
+      "primary_easing": "stepped-12fps",
+      "motion_signature": "held poses on twos, line boil, squash and stretch"
+    },
+    {
+      "id": "stop-motion",
+      "name": "Stop Motion",
+      "energy": "medium",
+      "best_for": "tactile product, food, crafts, whimsy",
+      "primary_easing": "stepped-12fps",
+      "motion_signature": "quantized increments, slight jitter, practical shadows"
+    },
+    {
+      "id": "cut-out-collage",
+      "name": "Cut-Out Collage",
+      "energy": "medium-high",
+      "best_for": "editorial, history, satire, kids",
+      "primary_easing": "stepped-8-12fps",
+      "motion_signature": "paper pieces nudge in with hinged joints and cut edges"
+    },
+    {
+      "id": "mixed-media",
+      "name": "Mixed Media",
+      "energy": "high",
+      "best_for": "music videos, fashion, youth brands",
+      "primary_easing": "mixed-frame-rates",
+      "motion_signature": "media collide on shared beats with contact shadows"
+    },
+    {
+      "id": "glitch-datamosh",
+      "name": "Glitch / Datamosh",
+      "energy": "very-high",
+      "best_for": "electronic music, gaming, cyber tech",
+      "primary_easing": "burst",
+      "motion_signature": "short RGB-split/slice bursts that snap back clean; flashes under 3/sec"
+    },
+    {
+      "id": "retro-80s-synthwave",
+      "name": "Retro 80s / Synthwave",
+      "energy": "high",
+      "best_for": "music, gaming, nightlife, retro products",
+      "primary_easing": "linear",
+      "motion_signature": "scrolling perspective grid, striped sun, chrome type, neon glow"
+    },
+    {
+      "id": "y2k",
+      "name": "Y2K",
+      "energy": "high",
+      "best_for": "beauty, fashion, pop music, Gen-Z commerce",
+      "primary_easing": "backOut",
+      "motion_signature": "chrome/bubble gloss, iridescent sheen, sparkle pops"
+    },
+    {
+      "id": "analog-film-grain",
+      "name": "Analog Film Grain / Vintage Film",
+      "energy": "low",
+      "best_for": "nostalgia, documentary, fashion film",
+      "primary_easing": "24fps",
+      "motion_signature": "animated grain, halation, gate weave, lifted blacks"
+    },
+    {
+      "id": "data-visualization",
+      "name": "Data Visualization / Infographic Motion",
+      "energy": "low-medium",
+      "best_for": "reports, growth stories, comparisons",
+      "primary_easing": "easeOutCubic",
+      "motion_signature": "staged chart build, object constancy, direct labels"
+    },
+    {
+      "id": "ui-product-motion",
+      "name": "UI / Product Motion",
+      "energy": "low-medium",
+      "best_for": "apps, SaaS promos, tutorials, launches",
+      "primary_easing": "material-standard",
+      "motion_signature": "functional enter/exit tokens, container transforms, stagger"
+    }
+  ]
+}

@@ -7,7 +7,7 @@
 
 ## Getting the toolkit from GitHub
 ```bash
-git clone https://github.com/Tecnodev-Studio/motion-graphics-studio.git
-cd motion-graphics-studio
+git clone https://github.com/Tecnodev-Studio/MONSTR-AI-Editor.git
+cd MONSTR-AI-Editor
 ```
 The workflow `.github/workflows/ci.yml` runs the self-test on every push. Releases: create one on GitHub and attach the zip.

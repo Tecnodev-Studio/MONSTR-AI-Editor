@@ -6,3 +6,6 @@ The toolkit is just files + a CLI, so any assistant that can read files and run 
 - **Local models** (Ollama, LM Studio, llama.cpp front-ends with tool use): same; smaller models do better with the examples: say "copy `examples/compare/project.py` and change texts, times and colours".
 - **Chat-only assistants (no shell)**: ask the assistant to write `project.py` and `phrases.txt`; you run the commands from the README yourself and paste back any error text and what `sheet.png` looks like.
 Tips for any model: always render stills and look at them; keep `project.py` small and edit instead of rewriting; use `MGS_DURATION=5` for quick tests; never run unreviewed project files.
+
+
+Whichever assistant you use, point it at `SKILL.md` first and make it choose and lock one of the 20 styles in `docs/styles.md` before building scenes.
