@@ -11,4 +11,5 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m mgs doctor
       - run: python tests/test_presets.py
+      - run: python tests/test_examples.py
       - run: python tests/selftest.py
