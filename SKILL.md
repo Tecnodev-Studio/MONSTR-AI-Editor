@@ -18,6 +18,9 @@ the video-editing style library is `docs/editing-styles.md`
 (+ `docs/editing-styles.json`), including transition and sound-effect
 decision tables. Design fundamentals, reference-video style cloning and
 the numbered style picker are in `docs/design-and-reference-styles.md`.
+Ready-made code presets for every numbered style are in `mgs/presets.py`
+(see `docs/presets.md`): build from the preset tokens/helpers first,
+customise second.
 
 ## 0. Setup (once)
 `pip install -r requirements.txt`, install FFmpeg, then `python -m mgs doctor`

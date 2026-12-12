@@ -1,4 +1,12 @@
 # Changelog
+## 3.0.0 - 2026-12-12
+Turned the numbered picker into code: `mgs/presets.py` with machine-readable
+presets for all 40 styles (M1-M20, E1-E20) and drawing helpers for
+M1/M2/M5/M6/M19, a style-presets demo project with rendered stills
+(`docs/assets/style-presets-sheet.png`), automated preset tests in CI
+(`tests/test_presets.py`), and `docs/presets.md`. Expanded the Arabic README
+with the style-picker workflow. License unchanged: Apache License 2.0.
+
 ## 2.1.0 - 2026-12-12
 Completed the 2.1.0 release with design fundamentals distilled from studied
 YouTube design/motion-design teaching, a reference-video style-cloning

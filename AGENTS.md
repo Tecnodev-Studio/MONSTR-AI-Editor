@@ -33,4 +33,6 @@ Essentials:
    match to numbered styles, adapt identity/assets). If the user cannot
    describe a style, show the numbered picker (M1-M20 / E1-E20) and build
    in the number they choose from their script, audio and shots.
-10. Keep the Apache-2.0 `LICENSE` and `NOTICE` files intact.
+10. Build from `mgs/presets.py` tokens/helpers for the chosen style number
+    before inventing scene code (`docs/presets.md`).
+11. Keep the Apache-2.0 `LICENSE` and `NOTICE` files intact.
