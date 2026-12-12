@@ -35,6 +35,7 @@ e = presets.get('E9')   # Retention: transition, rhythm, sfx_rule
 | M19 | `presets.data_scene(cv, title, data, t, t0)` | staged bar chart, direct labels |
 
 Demo project: `examples/style_presets_demo/` (one scene per helper).
+Worked examples for ALL 40 styles: `docs/examples.md` (`mgs/examples.py`).
 Tests: `python tests/test_presets.py` (all 40 presets + helpers draw).
 
 ## Honest scope
