@@ -11,6 +11,7 @@ MONSTR AI Editor is an expert system, not just a renderer: it turns any AI agent
 No subscriptions, no API keys, no cloud render, no paid assets. Everything is Python + FFmpeg.
 
 ## What you get
+- **Worked examples for all 40 styles** (`mgs/examples.py`, `docs/examples.md`) - a drawable example scene per motion style M1-M20, and a concrete edit decision list + timeline strip per editing style E1-E20 (shot lengths, transitions, SFX landings), with galleries in `examples/motion_gallery/` and `examples/editing_gallery/`.
 - **Ready-made code presets for all 40 styles** (`mgs/presets.py`, `docs/presets.md`) - palette/easing/timing/transition/caption/SFX tokens per number, drawing helpers for M1/M2/M5/M6/M19, a demo project and automated preset tests in CI.
 - **Reference-style cloning + numbered style picker** - send a reference video and the agent measures its design system (palette, type, layout, motion, cuts, sound), writes a style fingerprint and applies it to your script/audio/shots; or pick a style by number (**M1-M20** motion design, **E1-E20** editing) when you cannot describe what you want: `docs/design-and-reference-styles.md`.
 - **20 professional editing styles** - continuity, Soviet montage, jump-cut, cinéma vérité, news package, trailer, beat editing, vlog, retention, talking-head, podcast multicam, gaming montage, sports highlight, travel cinematic, speed ramping, match-cut, J/L-cut dialogue, split-screen, reaction, ASMR. Each teaches cutting rhythm, **when to place each transition**, **when sound effects land** relative to the picture, loudness targets and QC: `docs/editing-styles.md` (+ `docs/editing-styles.json`).
@@ -55,7 +56,7 @@ Point the assistant at `SKILL.md` (Agent-Skills format; works as a Claude skill)
 It draws motion graphics; it does **not** generate AI video, re-animate anime/footage, interpolate frames or upscale. See `docs/limits.md`. Estimated timing can be off by a word; the tool says so and lets you nudge it.
 
 ## Docs
-`docs/styles.md` · `editing-styles.md` · `design-and-reference-styles.md` · `presets.md` · `workflow.md` · `components.md` · `audio.md` · `style-analysis.md` · `script-craft.md` · `review-checklist.md` · `publishing.md` · `troubleshooting.md` · `limits.md` · `agents.md`
+`docs/styles.md` · `editing-styles.md` · `design-and-reference-styles.md` · `presets.md` · `examples.md` · `workflow.md` · `components.md` · `audio.md` · `style-analysis.md` · `script-craft.md` · `review-checklist.md` · `publishing.md` · `troubleshooting.md` · `limits.md` · `agents.md`
 
 ## Licence
 Apache License 2.0 (see `LICENSE` and `NOTICE`). Third-party notes in `THIRD_PARTY.md`. Only run `project.py` files you trust (they are Python code).

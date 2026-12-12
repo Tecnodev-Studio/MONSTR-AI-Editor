@@ -1,4 +1,15 @@
 # Changelog
+## 3.1.0 - 2026-12-12
+Worked examples for every style: `mgs/examples.py` with a drawable example
+scene for each motion style M1-M20 (`motion_scene`) and a concrete edit
+decision list plus drawable timeline strip for each editing style E1-E20
+(`editing_example`, `editing_timeline`) - shot lengths, transitions, and
+where SFX land relative to the cut. Catalog with stills in `docs/examples.md`
+(`docs/assets/motion-examples-sheet.png`, `editing-examples-sheet.png`),
+renderable galleries in `examples/motion_gallery/` and
+`examples/editing_gallery/`, automated tests in CI (`tests/test_examples.py`).
+Agents must look at the chosen style's example before building.
+
 ## 3.0.0 - 2026-12-12
 Turned the numbered picker into code: `mgs/presets.py` with machine-readable
 presets for all 40 styles (M1-M20, E1-E20) and drawing helpers for

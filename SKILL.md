@@ -19,7 +19,11 @@ the video-editing style library is `docs/editing-styles.md`
 decision tables. Design fundamentals, reference-video style cloning and
 the numbered style picker are in `docs/design-and-reference-styles.md`.
 Ready-made code presets for every numbered style are in `mgs/presets.py`
-(see `docs/presets.md`): build from the preset tokens/helpers first,
+(see `docs/presets.md`), and a worked example for every style is in
+`mgs/examples.py` (see `docs/examples.md`): LOOK at the chosen style's
+example before building - the drawable scene for M1-M20, the edit decision
+list and timeline strip for E1-E20 - then build from the preset
+tokens/helpers first,
 customise second.
 
 ## 0. Setup (once)
