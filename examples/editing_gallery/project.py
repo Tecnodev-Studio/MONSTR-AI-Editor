@@ -1,4 +1,4 @@
-"""Editing gallery (9:16): one worked example timeline for EVERY editing style E1-E20.
+"""Editing gallery (9:16): one worked example timeline for EVERY editing style E1-E41.
 
 Each scene draws mgs.examples.editing_timeline(cv, code, t, t0): shot blocks
 sized by duration, transition names on the cuts, white dots where SFX land
@@ -19,7 +19,7 @@ def _scene(code, i):
     def draw(cv, t, code=code, i=i):
         examples.editing_timeline(cv, code, t, i * 1.5 + .1)
 
-for i in range(20):
+for i in range(41):
     _scene(f'E{i + 1}', i)
 
 project.set_captions('phrase', size=44)
