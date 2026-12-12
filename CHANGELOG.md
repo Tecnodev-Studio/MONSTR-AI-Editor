@@ -1,4 +1,14 @@
 # Changelog
+## 2.1.0 - 2026-12-12
+Added a library of 20 documented professional video-editing (montage) styles
+(`docs/editing-styles.md`, machine-readable `docs/editing-styles.json`), each
+with origin, sources, cutting rhythm, signature transitions and when a hard
+cut is correct, sound design with frame/ms landing rules, programmatic
+recipes and QC checks, plus general transition and sound-effect decision
+tables and loudness targets. SKILL.md and AGENTS.md now require choosing one
+editing style alongside one motion-graphics style. License unchanged:
+Apache License 2.0.
+
 ## 2.0.0 - 2026-12-12
 Renamed to **MONSTR AI Editor** (formerly Motion Graphics Studio). Added a
 library of 20 documented professional motion-graphics styles

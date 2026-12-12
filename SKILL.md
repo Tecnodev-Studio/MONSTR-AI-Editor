@@ -1,6 +1,6 @@
 ---
 name: monstr-ai-editor
-description: MONSTR AI Editor - an expert motion-graphics system that turns any AI agent into a professional motion designer. Build finished motion-graphics videos (YouTube Shorts, Reels, TikTok, 16:9 explainers) with code, free and offline, in 20 documented professional styles (kinetic typography, Swiss, Bauhaus, Memphis, neo-brutalism, flat design, isometric, 2.5D parallax, liquid motion, morphing, cel, stop motion, cut-out collage, mixed media, glitch/datamosh, synthwave, Y2K, analog film grain, data visualization, UI/product motion). Covers idea and script, voice-over timing, style selection and locking, scene design, typography, colour, easing and timing recipes, transitions, sound design, word-synced captions (including Arabic/RTL), render and professional QC. Use whenever the user asks to make, edit, restyle, time, or analyse a motion-graphics / explainer / promo / Shorts video, asks for a video idea, script, palette, style, subtitles/SRT, or wants a video built from a voice-over file. Works with any AI agent that can run shell commands.
+description: MONSTR AI Editor - an expert motion-graphics system that turns any AI agent into a professional motion designer. Build finished motion-graphics videos (YouTube Shorts, Reels, TikTok, 16:9 explainers) with code, free and offline, in 20 documented professional styles (kinetic typography, Swiss, Bauhaus, Memphis, neo-brutalism, flat design, isometric, 2.5D parallax, liquid motion, morphing, cel, stop motion, cut-out collage, mixed media, glitch/datamosh, synthwave, Y2K, analog film grain, data visualization, UI/product motion). Covers idea and script, voice-over timing, style selection and locking, scene design, typography, colour, easing and timing recipes, transitions, sound design, word-synced captions (including Arabic/RTL), render and professional QC. Also teaches 20 documented professional video-editing (montage) styles - continuity, Soviet montage, jump-cut, cinema verite, news package, trailer, beat editing, vlog, retention, talking-head, podcast multicam, gaming montage, sports highlight, travel cinematic, speed ramping, match-cut, J/L-cut dialogue, split-screen, reaction, ASMR - with decision tables for when to place each transition and sound effect and exactly how they land relative to the picture. Use whenever the user asks to make, edit, restyle, time, or analyse a motion-graphics / explainer / promo / Shorts video, asks for a video idea, script, palette, style, subtitles/SRT, or wants a video built from a voice-over file. Works with any AI agent that can run shell commands.
 ---
 
 # MONSTR AI Editor - expert motion-graphics workflow
@@ -13,8 +13,10 @@ it does not move.
 
 Toolkit: `python -m mgs <command>` (repo root). Free + offline: Python
 (numpy, scipy, opencv, Pillow) and FFmpeg. Read the linked doc only when you
-reach that step. The style library is `docs/styles.md` (+ machine-readable
-`docs/styles.json`).
+reach that step. The motion-graphics style library is `docs/styles.md` (+ `docs/styles.json`);
+the video-editing style library is `docs/editing-styles.md`
+(+ `docs/editing-styles.json`), including transition and sound-effect
+decision tables.
 
 ## 0. Setup (once)
 `pip install -r requirements.txt`, install FFmpeg, then `python -m mgs doctor`
@@ -146,6 +148,38 @@ real image used. Offer specific edits ("scene 3 timing, a different
 palette"). Publishing help: `docs/publishing.md`. Publish only the exact
 title/description/media the user approved, or under a standing permission
 the user explicitly granted; verify the post is live and report its link.
+
+## Editing craft: cuts, transitions and sound (mandatory)
+A finished video combines ONE motion-graphics style (how elements look/move)
+with ONE editing style (how shots/scenes are cut and sounded). Choose the
+editing style from the 20 documented styles in `docs/editing-styles.md` and
+justify it in one sentence in the project notes.
+
+- **Default to the hard cut.** It carries the overwhelming majority of
+  professional joins. Every non-cut transition must have a meaning you can
+  name: dissolve = time/memory, fade = chapter, whip = energy/direction,
+  match cut = idea link, smash cut = shock/comedy, J/L cut = audio bridge.
+  If you cannot name the meaning, use a hard cut.
+- **Cut on information.** A shot ends when the viewer has received its
+  information; pacing is new information per second, not cuts per second.
+  Hook in the first 3-10 s (platform dependent), re-hook at planned
+  intervals in long formats, and trim dead silence to the style's threshold
+  (talking-head: cut silences over about 0.5 s; keep breath where the style
+  is observational/ASMR).
+- **Sound leads or lands, never trails.** Whoosh starts 100-500 ms before
+  the cut and peaks on it; impact lands exactly on the impact frame (50 ms
+  late reads as sloppy); riser ends dead at the reveal; pop lands on the
+  text's first frame; deliberate silence of 300-600 ms before a payoff is a
+  sound decision. Keep SFX about 6 dB below dialogue and sparse in dialogue
+  edits (at most about one per 2 s) unless the style is trailer/gaming.
+- **Audio bridges smooth scene changes.** J-cut (next scene's audio starts
+  before its picture) and L-cut (audio continues over new picture) by a few
+  frames to about 2 s, per the style recipe.
+- **Loudness targets:** YouTube about -14 LUFS / -1 dBTP, podcast about
+  -16 LUFS, broadcast EBU R128 -23 LUFS, ASMR about -20 LUFS. Measure the
+  delivered file; do not guess.
+- **Safety:** flashes under 3 per second, no essential information carried
+  by a transition or SFX alone, captions stay readable through every cut.
 
 ## Rules
 Free-only and offline. Be honest about uncertainty. Don't redo a 15-minute

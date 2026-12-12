@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "monstr-ai-editor"
-version = "2.0.0"
-description = "MONSTR AI Editor: free, offline, model-agnostic expert system for building motion-graphics videos with code in 20 documented professional styles (Shorts/Reels/YouTube)."
+version = "2.1.0"
+description = "MONSTR AI Editor: free, offline, model-agnostic expert system for building motion-graphics videos with code in 20 documented motion-graphics styles and 20 documented video-editing styles (Shorts/Reels/YouTube)."
 readme = "README.md"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.9"

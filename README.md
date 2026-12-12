@@ -6,11 +6,12 @@
 
 Build motion-graphics videos (YouTube Shorts / Reels / TikTok / 16:9 explainers) **with code**, for free, offline, and with any AI assistant that can run shell commands.
 
-MONSTR AI Editor is an expert system, not just a renderer: it turns any AI agent into a professional motion designer with **20 documented professional styles**, style-selection and locking rules, timing/easing recipes, and mandatory visual QC.
+MONSTR AI Editor is an expert system, not just a renderer: it turns any AI agent into a professional motion designer with **20 documented motion-graphics styles + 20 documented video-editing (montage) styles**, style-selection and locking rules, timing/easing recipes, transition and sound-effect decision tables, and mandatory visual QC.
 
 No subscriptions, no API keys, no cloud render, no paid assets. Everything is Python + FFmpeg.
 
 ## What you get
+- **20 professional editing styles** - continuity, Soviet montage, jump-cut, cinéma vérité, news package, trailer, beat editing, vlog, retention, talking-head, podcast multicam, gaming montage, sports highlight, travel cinematic, speed ramping, match-cut, J/L-cut dialogue, split-screen, reaction, ASMR. Each teaches cutting rhythm, **when to place each transition**, **when sound effects land** relative to the picture, loudness targets and QC: `docs/editing-styles.md` (+ `docs/editing-styles.json`).
 - **20 professional styles** - kinetic typography, Swiss, Bauhaus, Memphis, neo-brutalism, flat design, isometric, 2.5D parallax, liquid motion, morphing, cel, stop motion, cut-out collage, mixed media, glitch/datamosh, synthwave, Y2K, analog film grain, data visualization, UI/product motion. Each with origin, sources, visual/motion rules, a programmatic recipe and QC checks: `docs/styles.md` (+ `docs/styles.json`).
 - **Scenes as code** - titles, cards that slide in, stamps, counters, bar/line charts, kinetic typography, lower thirds, logo reveals, whiteboard stroke drawing, confetti, speed lines, lightning, progress rings.
 - **9 transitions** (crossfade, dip, slide, wipe, zoom, glitch, iris, cut) and **post-fx** (grain, vignette, bloom, camera shake, punch zoom, grade, flash).
@@ -52,7 +53,7 @@ Point the assistant at `SKILL.md` (Agent-Skills format; works as a Claude skill)
 It draws motion graphics; it does **not** generate AI video, re-animate anime/footage, interpolate frames or upscale. See `docs/limits.md`. Estimated timing can be off by a word; the tool says so and lets you nudge it.
 
 ## Docs
-`docs/styles.md` · `workflow.md` · `components.md` · `audio.md` · `style-analysis.md` · `script-craft.md` · `review-checklist.md` · `publishing.md` · `troubleshooting.md` · `limits.md` · `agents.md`
+`docs/styles.md` · `editing-styles.md` · `workflow.md` · `components.md` · `audio.md` · `style-analysis.md` · `script-craft.md` · `review-checklist.md` · `publishing.md` · `troubleshooting.md` · `limits.md` · `agents.md`
 
 ## Licence
 Apache License 2.0 (see `LICENSE` and `NOTICE`). Third-party notes in `THIRD_PARTY.md`. Only run `project.py` files you trust (they are Python code).

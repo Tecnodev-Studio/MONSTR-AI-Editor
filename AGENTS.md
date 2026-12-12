@@ -3,13 +3,17 @@
 You are helping a person make a motion-graphics video with **MONSTR AI
 Editor**, an expert motion-graphics system. Read `SKILL.md` first: it is the
 complete, tool-agnostic workflow, including choosing and locking one of the
-20 documented professional styles in `docs/styles.md` before building.
+20 documented motion-graphics styles in `docs/styles.md` and one of the 20
+documented video-editing styles in `docs/editing-styles.md` before building.
 
 Essentials:
 1. Run `python -m mgs doctor`. Fix what it reports before anything else.
-2. Pick ONE primary style per video from `docs/styles.md`, lock its palette,
-   type, easing and transition system in the project file, and follow that
-   style's recipe numbers and QC checks. Never invent a style name.
+2. Pick ONE primary motion-graphics style from `docs/styles.md` and ONE
+   primary editing style from `docs/editing-styles.md`; lock palette, type,
+   easing, cutting rhythm, transition and SFX rules in the project file and
+   follow both styles' recipe numbers and QC checks. Never invent a style
+   name. Default to the hard cut; every transition and SFX needs a named
+   meaning and a timed landing relative to the picture.
 3. Never claim a render worked without looking at it: render **stills**,
    view the image, then render; afterwards run `python -m mgs check` and
    view `check_sheet.png`.
