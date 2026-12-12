@@ -28,4 +28,9 @@ Essentials:
    matches the user's channel, follow it.
 8. Long renders: `python -m mgs render project.py --detach`, then poll
    `render.log`.
-9. Keep the Apache-2.0 `LICENSE` and `NOTICE` files intact.
+9. If the user sends a reference video, clone its style system using the
+   protocol in `docs/design-and-reference-styles.md` (measure, fingerprint,
+   match to numbered styles, adapt identity/assets). If the user cannot
+   describe a style, show the numbered picker (M1-M20 / E1-E20) and build
+   in the number they choose from their script, audio and shots.
+10. Keep the Apache-2.0 `LICENSE` and `NOTICE` files intact.

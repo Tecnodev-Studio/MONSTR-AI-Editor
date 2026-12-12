@@ -16,7 +16,8 @@ Toolkit: `python -m mgs <command>` (repo root). Free + offline: Python
 reach that step. The motion-graphics style library is `docs/styles.md` (+ `docs/styles.json`);
 the video-editing style library is `docs/editing-styles.md`
 (+ `docs/editing-styles.json`), including transition and sound-effect
-decision tables.
+decision tables. Design fundamentals, reference-video style cloning and
+the numbered style picker are in `docs/design-and-reference-styles.md`.
 
 ## 0. Setup (once)
 `pip install -r requirements.txt`, install FFmpeg, then `python -m mgs doctor`
@@ -36,6 +37,20 @@ where it will be published. If the user gives a reference video, analyse it
 you measure it).
 If `profiles/` has a file for this user/channel, follow it (language rules,
 brand colours, recurring CTA). A channel profile outranks generic taste.
+
+**Two shortcuts the user may use instead of describing a design:**
+- **Reference video:** they send a video whose design style they like.
+  Follow the cloning protocol in `docs/design-and-reference-styles.md`:
+  measure it (frames/contact sheet, palette, type, motion, cuts, sound),
+  write the style fingerprint, match it to the closest numbered library
+  styles, lock the adapted system with the user's own identity/assets,
+  and report what was cloned vs changed. Clone the style system, never
+  protected assets/text/music/footage.
+- **Style by number:** if they cannot describe the style, show the numbered
+  picker (M1-M20 motion design, E1-E20 editing) from
+  `docs/design-and-reference-styles.md` and ask which number. They reply
+  e.g. "M5" or "M5 + E9" and send script + voice-over + shots; build in
+  exactly that style. A bare number means the motion style (M).
 
 ## 2. Choose and lock ONE style (the expert step)
 Open `docs/styles.md`. Pick **one primary style** from the 20 documented

@@ -1,5 +1,11 @@
 # Changelog
 ## 2.1.0 - 2026-12-12
+Completed the 2.1.0 release with design fundamentals distilled from studied
+YouTube design/motion-design teaching, a reference-video style-cloning
+protocol (measure, style fingerprint, match to numbered library styles,
+adapt identity/assets), and a numbered style picker (M1-M20 motion design,
+E1-E20 editing) for users who cannot describe the style they want
+(`docs/design-and-reference-styles.md`).
 Added a library of 20 documented professional video-editing (montage) styles
 (`docs/editing-styles.md`, machine-readable `docs/editing-styles.json`), each
 with origin, sources, cutting rhythm, signature transitions and when a hard
